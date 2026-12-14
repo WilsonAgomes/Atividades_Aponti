@@ -1,0 +1,32 @@
+table DimVia
+	lineageTag: f96f8367-fa76-4135-aa4e-2c09553b8f07
+
+	column id_via
+		dataType: int64
+		isHidden
+		lineageTag: 6a5506a1-d95a-4fa0-8443-8368bcb374f9
+		summarizeBy: none
+		sourceColumn: id_via
+
+	column tipo_pista
+		dataType: string
+		lineageTag: 20f0fd4c-20d7-4a47-a62c-f835e4ba8a26
+		summarizeBy: none
+		sourceColumn: tipo_pista
+
+	column tracado_via
+		dataType: string
+		lineageTag: 39a87785-aa1a-452b-be71-5de8a25afd20
+		summarizeBy: none
+		sourceColumn: tracado_via
+
+	column sentido_via
+		dataType: string
+		lineageTag: f2ff5bb0-8dc6-4d47-ac88-cdb4d6af130b
+		summarizeBy: none
+		sourceColumn: sentido_via
+
+	partition DimVia = m
+		mode: import
+		source = qDimVia
+

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a0010000000000000003",
+  "position": {
+    "x": 810,
+    "y": 184,
+    "z": 3000,
+    "width": 446,
+    "height": 500,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Tipo de acidente"
+                }
+              },
+              "queryRef": "Acidentes.Tipo de acidente",
+              "nativeQueryRef": "Tipo de acidente"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de acidentes"
+                }
+              },
+              "queryRef": "Acidentes.Total de acidentes",
+              "nativeQueryRef": "Total de acidentes"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "% de acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.% de acidentes fatais",
+              "nativeQueryRef": "% de acidentes fatais"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Acidentes"
+                  }
+                },
+                "Property": "Total de acidentes"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    }
+  }
+}

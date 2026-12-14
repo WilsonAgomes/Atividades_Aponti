@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Atividade_2_Unidade_6_PRF_2025"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "889da53a-1533-40c5-8f36-da470aaab9bf"
+  }
+}

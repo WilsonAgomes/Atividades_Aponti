@@ -1,0 +1,53 @@
+{
+  "position": {
+    "x": 24,
+    "y": 16,
+    "z": 9000,
+    "width": 280,
+    "height": 88,
+    "tabOrder": 9000
+  },
+  "name": "v4000000000000000009",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLocalidade"
+                    }
+                  },
+                  "Property": "uf"
+                }
+              },
+              "queryRef": "DimLocalidade.uf",
+              "nativeQueryRef": "uf"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

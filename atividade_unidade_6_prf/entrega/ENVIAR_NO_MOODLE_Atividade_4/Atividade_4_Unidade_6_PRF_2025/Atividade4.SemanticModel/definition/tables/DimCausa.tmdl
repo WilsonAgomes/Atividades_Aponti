@@ -1,0 +1,20 @@
+table DimCausa
+	lineageTag: 3f470e83-ef2c-409f-9007-60951f87e8cb
+
+	column id_causa
+		dataType: int64
+		isHidden
+		lineageTag: 203b4a46-5697-43ec-8395-1f99c735ab2d
+		summarizeBy: none
+		sourceColumn: id_causa
+
+	column causa_acidente
+		dataType: string
+		lineageTag: a5791ad7-47ea-413c-9a73-0cb289258804
+		summarizeBy: none
+		sourceColumn: causa_acidente
+
+	partition DimCausa = m
+		mode: import
+		source = qDimCausa
+

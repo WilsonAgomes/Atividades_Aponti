@@ -1,0 +1,74 @@
+/// Calendário completo de 2025, com meses e dias da semana ordenados cronologicamente.
+table DimData
+	lineageTag: 027c8daf-7f83-46c0-8202-7bc30ae09b63
+
+	column data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 3726e9e7-1e6b-4050-b1e1-a18a27dc111c
+		summarizeBy: none
+		sourceColumn: data
+
+	column ano
+		dataType: int64
+		lineageTag: 4a97c8dc-5048-4af8-b338-bc5d8702be56
+		summarizeBy: none
+		sourceColumn: ano
+
+	column mes_num
+		dataType: int64
+		isHidden
+		lineageTag: 8cc375ae-8162-4521-a87d-7a28b5252d7b
+		summarizeBy: none
+		sourceColumn: mes_num
+
+	column mes
+		dataType: string
+		lineageTag: 75d98897-fdf3-4e6b-9e4d-9370bf22d1e8
+		summarizeBy: none
+		sourceColumn: mes
+		sortByColumn: mes_num
+
+	column trimestre
+		dataType: int64
+		lineageTag: 6c98d383-3fe8-4901-8da6-9fbb807007a4
+		summarizeBy: none
+		sourceColumn: trimestre
+
+	column dia_semana_num
+		dataType: int64
+		isHidden
+		lineageTag: 1ea03944-04f6-4583-ba60-c3afcd331708
+		summarizeBy: none
+		sourceColumn: dia_semana_num
+
+	column dia_semana
+		dataType: string
+		lineageTag: 00011507-1c7f-4d1d-918b-917689bece07
+		summarizeBy: none
+		sourceColumn: dia_semana
+		sortByColumn: dia_semana_num
+
+	column fim_de_semana
+		dataType: int64
+		lineageTag: 7af9fa08-b7b1-48c5-8f1e-38bb85391818
+		summarizeBy: none
+		sourceColumn: fim_de_semana
+
+	partition DimData = m
+		mode: import
+		source =
+				let
+				    Datas = List.Dates(#date(2025, 1, 1), 365, #duration(1,0,0,0)),
+				    T = Table.FromList(Datas, Splitter.SplitByNothing(), {"data"}),
+				    Tipos = Table.TransformColumnTypes(T, {{"data", type date}}),
+				    Ano = Table.AddColumn(Tipos, "ano", each Date.Year([data]), Int64.Type),
+				    MesN = Table.AddColumn(Ano, "mes_num", each Date.Month([data]), Int64.Type),
+				    Mes = Table.AddColumn(MesN, "mes", each Date.MonthName([data], "pt-BR"), type text),
+				    Trimestre = Table.AddColumn(Mes, "trimestre", each Date.QuarterOfYear([data]), Int64.Type),
+				    DiaN = Table.AddColumn(Trimestre, "dia_semana_num", each Date.DayOfWeek([data], Day.Monday)+1, Int64.Type),
+				    Dia = Table.AddColumn(DiaN, "dia_semana", each Date.DayOfWeekName([data], "pt-BR"), type text),
+				    FimSemana = Table.AddColumn(Dia, "fim_de_semana", each if [dia_semana_num]>=6 then 1 else 0, Int64.Type)
+				in
+				    FimSemana
+

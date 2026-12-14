@@ -1,0 +1,7 @@
+ATIVIDADE 5 — PÁGINAS ANALÍTICAS ORIENTADAS AO ALVO
+
+Abra o arquivo Atividade_5_Unidade_6_PRF_2025.pbip no Power BI Desktop. O projeto preserva as quatro páginas da Atividade 4 e acrescenta quatro páginas: Causas e Tipos, Fatores da Gravidade, Cruzamentos com Acidente Fatal e Segmentos Críticos. As páginas incluem segmentadores de UF, tipo de acidente e mês.
+
+O arquivo HIPOTESES_MODULO_7.txt registra cinco hipóteses para investigação e explica a limitação de não haver medida de exposição ao tráfego.
+
+A pasta dados contém a base utilizada. Se abrir o projeto em outro computador, ajuste o parâmetro CaminhoCSV no Power Query para apontar ao CSV incluído nesta pasta. O ZIP contém o projeto PBIP; não é um arquivo PBIX.

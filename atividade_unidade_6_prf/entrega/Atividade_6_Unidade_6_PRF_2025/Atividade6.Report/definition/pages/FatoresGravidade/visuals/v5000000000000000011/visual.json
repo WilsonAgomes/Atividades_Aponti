@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "v5000000000000000011",
+  "position": {
+    "x": 24,
+    "y": 120,
+    "z": 11000,
+    "height": 540,
+    "width": 600,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimContexto"
+                    }
+                  },
+                  "Property": "fase_dia"
+                }
+              },
+              "queryRef": "DimContexto.fase_dia",
+              "nativeQueryRef": "fase_dia",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Percentual de Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Percentual de Acidentes Fatais",
+              "nativeQueryRef": "Percentual de Acidentes Fatais"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoAcidentes"
+                  }
+                },
+                "Property": "Percentual de Acidentes Fatais"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Percentual fatal por fase do dia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

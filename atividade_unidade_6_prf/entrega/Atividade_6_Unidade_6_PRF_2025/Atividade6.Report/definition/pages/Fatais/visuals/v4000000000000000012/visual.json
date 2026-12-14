@@ -1,0 +1,37 @@
+{
+  "position": {
+    "x": 24,
+    "y": 120,
+    "z": 12000,
+    "width": 384,
+    "height": 130,
+    "tabOrder": 12000
+  },
+  "name": "v4000000000000000012",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Acidentes Fatais Exibição"
+                }
+              },
+              "queryRef": "FatoAcidentes.Acidentes Fatais Exibição",
+              "nativeQueryRef": "Acidentes Fatais Exibição"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

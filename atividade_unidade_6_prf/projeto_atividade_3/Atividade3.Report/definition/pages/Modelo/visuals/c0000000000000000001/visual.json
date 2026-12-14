@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "c0000000000000000001",
+  "position": {
+    "x": 32,
+    "y": 96,
+    "z": 1000,
+    "height": 220,
+    "width": 384,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCausa"
+                    }
+                  },
+                  "Property": "Total Acidentes Exibição"
+                }
+              },
+              "queryRef": "DimCausa.Total Acidentes Exibição",
+              "nativeQueryRef": "Total Acidentes Exibição"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

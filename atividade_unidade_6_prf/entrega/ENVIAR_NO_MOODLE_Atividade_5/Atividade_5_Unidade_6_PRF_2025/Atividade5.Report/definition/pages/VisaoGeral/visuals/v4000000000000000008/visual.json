@@ -1,0 +1,128 @@
+{
+  "position": {
+    "x": 24,
+    "y": 286,
+    "z": 8000,
+    "width": 1232,
+    "height": 400,
+    "tabOrder": 8000
+  },
+  "name": "v4000000000000000008",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimData"
+                    }
+                  },
+                  "Property": "mes"
+                }
+              },
+              "queryRef": "DimData.mes",
+              "nativeQueryRef": "mes"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Total Acidentes"
+                }
+              },
+              "queryRef": "FatoAcidentes.Total Acidentes",
+              "nativeQueryRef": "Total Acidentes"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Acidentes Fatais",
+              "nativeQueryRef": "Acidentes Fatais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Percentual de Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Percentual de Acidentes Fatais",
+              "nativeQueryRef": "Percentual de Acidentes Fatais"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoAcidentes"
+                  }
+                },
+                "Property": "Total Acidentes"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Acidentes registrados por mês'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

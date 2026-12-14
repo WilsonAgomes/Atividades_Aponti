@@ -1,0 +1,115 @@
+{
+  "position": {
+    "x": 650,
+    "y": 120,
+    "z": 17000,
+    "width": 606,
+    "height": 540,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimTipoAcidente"
+                    }
+                  },
+                  "Property": "tipo_acidente"
+                }
+              },
+              "queryRef": "DimTipoAcidente.tipo_acidente",
+              "nativeQueryRef": "tipo_acidente"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Percentual de Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Percentual de Acidentes Fatais",
+              "nativeQueryRef": "Percentual de Acidentes Fatais"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimContexto"
+                    }
+                  },
+                  "Property": "condicao_meteorologica"
+                }
+              },
+              "queryRef": "DimContexto.condicao_meteorologica",
+              "nativeQueryRef": "condicao_meteorologica"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoAcidentes"
+                  }
+                },
+                "Property": "Percentual de Acidentes Fatais"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Percentual fatal por tipo e condição meteorológica'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "v5000000000000000017"
+}
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard PRF 2025 - Relatório"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "889da53a-1533-40c5-8f36-da470aaab9bf"
+  }
+}

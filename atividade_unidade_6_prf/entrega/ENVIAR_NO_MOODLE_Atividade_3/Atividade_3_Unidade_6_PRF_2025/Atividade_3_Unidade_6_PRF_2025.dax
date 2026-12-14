@@ -1,0 +1,17 @@
+-- Medidas DAX — Atividade 3 / Unidade 6
+-- Base: acidentes registrados pela PRF em rodovias federais em 2025.
+
+Total Acidentes = COUNTROWS(FatoAcidentes)
+
+Total Mortos = SUM(FatoAcidentes[mortos])
+
+Total Feridos = SUM(FatoAcidentes[feridos])
+
+Acidentes Fatais = SUM(FatoAcidentes[acidente_fatal])
+
+Percentual de Acidentes Fatais =
+DIVIDE([Acidentes Fatais], [Total Acidentes])
+
+-- Letalidade: mortos entre o total de vítimas (mortos + feridos).
+Taxa de Letalidade =
+DIVIDE([Total Mortos], [Total Vitimas])

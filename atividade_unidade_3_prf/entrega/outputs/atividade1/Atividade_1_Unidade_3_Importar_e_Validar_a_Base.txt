@@ -1,0 +1,79 @@
+Atividade 1: Importar e Validar a Base
+
+1. Criação da tabela
+
+INSTALL encodings;
+LOAD encodings;
+
+CREATE OR REPLACE TABLE acidentes_prf_2025 AS
+SELECT * FROM read_csv_auto(
+    'C:/Users/ultro/Downloads/dados_abertos_prf-datatran2025 (10).csv',
+    delim = ';',
+    header = true,
+    encoding = 'latin-1',
+    sample_size = -1
+);
+
+Resultado: tabela acidentes_prf_2025 criada no DuckDB.
+
+2. Conferência dos tipos
+
+DESCRIBE acidentes_prf_2025;
+
+Campo                          | Tipo
+-----------------------------------------------
+id                             | BIGINT
+data_inversa                   | DATE
+dia_semana                     | VARCHAR
+horario                        | TIME
+uf                             | VARCHAR
+br                             | BIGINT
+km                             | VARCHAR
+municipio                      | VARCHAR
+causa_acidente                 | VARCHAR
+tipo_acidente                  | VARCHAR
+classificacao_acidente         | VARCHAR
+fase_dia                       | VARCHAR
+sentido_via                    | VARCHAR
+condicao_metereologica         | VARCHAR
+tipo_pista                     | VARCHAR
+tracado_via                    | VARCHAR
+uso_solo                       | VARCHAR
+pessoas                        | BIGINT
+mortos                         | BIGINT
+feridos_leves                  | BIGINT
+feridos_graves                 | BIGINT
+ilesos                         | BIGINT
+ignorados                      | BIGINT
+feridos                        | BIGINT
+veiculos                       | BIGINT
+latitude                       | VARCHAR
+longitude                      | VARCHAR
+regional                       | VARCHAR
+delegacia                      | VARCHAR
+uop                            | VARCHAR
+
+Conferência: data_inversa foi reconhecida como DATE; horario, como TIME;
+as contagens, como BIGINT. Os campos km, latitude e longitude ficaram
+como VARCHAR porque usam vírgula decimal. Precisarão de conversão
+para cálculos numéricos; nesta etapa, foram mantidos como importados.
+
+3. Total de registros
+
+SELECT COUNT(*) AS total_registros FROM acidentes_prf_2025;
+
+total_registros
+72529
+
+Total conferido também pela leitura do CSV: 72.529 registros, sem o cabeçalho.
+
+4. Erros de importação e caminho do arquivo
+
+Arquivo: C:\Users\ultro\Downloads\dados_abertos_prf-datatran2025 (10).csv
+
+A primeira tentativa, com a codificação padrão UTF-8, apresentou erro de codificação. A importação foi concluída usando a extensão encodings e a codificação latin-1, sem descartar linhas.
+
+Mensagem retornada na primeira tentativa:
+Invalid unicode (byte sequence mismatch) detected. This file is not utf-8 encoded.
+
+Também foi testado o nome windows-1252, não aceito. A codificação latin-1 foi aceita.

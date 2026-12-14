@@ -1,0 +1,9 @@
+-- Atividade 4 / Unidade 6 — Medidas de apoio do dashboard PRF 2025
+
+Total Acidentes = COUNTROWS(FatoAcidentes)
+Total Mortos = SUM(FatoAcidentes[mortos])
+Total Feridos = SUM(FatoAcidentes[feridos])
+Total Vitimas = SUM(FatoAcidentes[total_vitimas])
+Acidentes Fatais = SUM(FatoAcidentes[acidente_fatal])
+Percentual de Acidentes Fatais = DIVIDE([Acidentes Fatais], [Total Acidentes])
+Taxa de Letalidade = DIVIDE([Total Mortos], [Total Vitimas])

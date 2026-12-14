@@ -1,0 +1,74 @@
+expression CaminhoCSV = "C:\\Users\\ultro\\OneDrive\\Documentos\\GitHub\\Atividades_Aponti\\atividade_unidade_6_prf\\entrega\\ENVIAR_NO_MOODLE_Atividade_3\\Atividade_3_Unidade_6_PRF_2025\\dados\\base_analitica_prf_2025.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: c9596383-3374-4105-94fe-2f24460c7a68
+
+	annotation PBI_ResultType = Text
+
+expression BaseAnalitica =
+		let
+		    Fonte = Csv.Document(File.Contents(CaminhoCSV), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+		    Cabecalhos = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+		    Vazios = Table.TransformColumns(Cabecalhos, List.Transform({"regional", "delegacia", "uop"}, (c) => {c, each if _ = null or Text.Trim(_) = "" then "NÃO INFORMADO" else _, type text})),
+		    Tipos = Table.TransformColumnTypes(Vazios, {{"id", Int64.Type}, {"data_inversa", type date}, {"dia_semana", type text}, {"horario", type time}, {"uf", type text}, {"br", Int64.Type}, {"km", type number}, {"municipio", type text}, {"causa_acidente", type text}, {"tipo_acidente", type text}, {"classificacao_acidente", type text}, {"fase_dia", type text}, {"sentido_via", type text}, {"condicao_metereologica", type text}, {"tipo_pista", type text}, {"tracado_via", type text}, {"uso_solo", type text}, {"pessoas", Int64.Type}, {"mortos", Int64.Type}, {"feridos_leves", Int64.Type}, {"feridos_graves", Int64.Type}, {"ilesos", Int64.Type}, {"ignorados", Int64.Type}, {"feridos", Int64.Type}, {"veiculos", Int64.Type}, {"latitude", type number}, {"longitude", type number}, {"regional", type text}, {"delegacia", type text}, {"uop", type text}, {"ano", Int64.Type}, {"mes", Int64.Type}, {"trimestre", Int64.Type}, {"dia_semana_num", Int64.Type}, {"fim_de_semana", Int64.Type}, {"hora", Int64.Type}, {"turno", type text}, {"faixa_horaria", type text}, {"acidente_fatal", Int64.Type}, {"total_vitimas", Int64.Type}, {"acidente_grave", Int64.Type}, {"indice_gravidade", Int64.Type}, {"br_formatada", type text}, {"chave_localidade", type text}}, "en-US"),
+		    Nomes = Table.RenameColumns(Tipos, {{"data_inversa", "data"}, {"condicao_metereologica", "condicao_meteorologica"}})
+		in
+		    Nomes
+	lineageTag: dc7c009c-e7f5-4aad-a34a-2b56d534cb18
+
+	annotation PBI_ResultType = Table
+
+expression qDimCausa =
+		let
+		    Selecionadas = Table.SelectColumns(BaseAnalitica, {"causa_acidente"}),
+		    Unicas = Table.Distinct(Selecionadas),
+		    Chave = Table.AddIndexColumn(Unicas, "id_causa", 1, 1, Int64.Type)
+		in
+		    Table.Buffer(Chave)
+	lineageTag: 1e85b036-4231-40c0-90d4-e0b9623edb14
+
+	annotation PBI_ResultType = Table
+
+expression qDimTipoAcidente =
+		let
+		    Selecionadas = Table.SelectColumns(BaseAnalitica, {"tipo_acidente", "classificacao_acidente"}),
+		    Unicas = Table.Distinct(Selecionadas),
+		    Chave = Table.AddIndexColumn(Unicas, "id_tipo_acidente", 1, 1, Int64.Type)
+		in
+		    Table.Buffer(Chave)
+	lineageTag: 3501c73b-9a7e-4382-8a9e-70e3af5c602e
+
+	annotation PBI_ResultType = Table
+
+expression qDimVia =
+		let
+		    Selecionadas = Table.SelectColumns(BaseAnalitica, {"tipo_pista", "tracado_via", "sentido_via"}),
+		    Unicas = Table.Distinct(Selecionadas),
+		    Chave = Table.AddIndexColumn(Unicas, "id_via", 1, 1, Int64.Type)
+		in
+		    Table.Buffer(Chave)
+	lineageTag: 54938612-9dab-4f37-9946-327369554269
+
+	annotation PBI_ResultType = Table
+
+expression qDimContexto =
+		let
+		    Selecionadas = Table.SelectColumns(BaseAnalitica, {"fase_dia", "condicao_meteorologica"}),
+		    Unicas = Table.Distinct(Selecionadas),
+		    Chave = Table.AddIndexColumn(Unicas, "id_contexto", 1, 1, Int64.Type)
+		in
+		    Table.Buffer(Chave)
+	lineageTag: 78d4b6e9-0b37-4773-b6d1-83f99ae59626
+
+	annotation PBI_ResultType = Table
+
+expression qDimLocalidade =
+		let
+		    Selecionadas = Table.SelectColumns(BaseAnalitica, {"uf", "municipio", "br", "br_formatada", "km", "latitude", "longitude", "uso_solo", "regional", "delegacia", "uop"}),
+		    Unicas = Table.Distinct(Selecionadas),
+		    Chave = Table.AddIndexColumn(Unicas, "id_localidade", 1, 1, Int64.Type)
+		in
+		    Table.Buffer(Chave)
+	lineageTag: ff66ae7b-bb09-4357-b977-7fc96eed0406
+
+	annotation PBI_ResultType = Table
+
+

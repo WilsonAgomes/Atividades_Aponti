@@ -1,0 +1,14 @@
+Dashboard Completo PRF 2025 — diagnóstico (16/11/2026)
+
+Estado: O PBIX ainda não foi gerado.
+
+Projeto preservado: Dashboard_Completo_PRF_2025 (PBIP)
+Pacote original preservado: Dashboard_Completo_PRF_2025.zip
+
+Verificações feitas:
+- O projeto PBIP abre no Power BI Desktop e contém 8 páginas e 7 tabelas.
+- O CSV incluído possui 72.529 registros, 44 colunas esperadas e formatos de data/hora válidos.
+- Ao abrir no Power BI Desktop, o aplicativo exibe alertas de tabelas incompletas/sem dados e os visuais ficam vazios.
+- O painel de dados lista as tabelas, mas sem conteúdo carregado.
+
+Consequência: não salvar ou enviar um PBIX como se estivesse completo enquanto a atualização das consultas falhar. O arquivo final PBIX deverá ser criado por Arquivo > Salvar como após corrigir a carga e confirmar que os visuais exibem dados.

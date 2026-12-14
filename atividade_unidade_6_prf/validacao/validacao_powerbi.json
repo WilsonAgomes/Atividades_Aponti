@@ -1,0 +1,168 @@
+{
+  "totais": {
+    "[acidentes]": 72529,
+    "[ids_distintos]": 72529,
+    "[mortos]": 6043,
+    "[feridos]": 83550,
+    "[feridos_leves]": 63532,
+    "[feridos_graves]": 20018,
+    "[total_vitimas]": 89593,
+    "[acidentes_fatais]": 5210,
+    "[pessoas]": 188346,
+    "[veiculos]": 144922,
+    "[ilesos]": 76406,
+    "[ignorados]": 28630
+  },
+  "dimensoes": {
+    "[DimData]": 365,
+    "[DimCausa]": 69,
+    "[DimTipoAcidente]": 50,
+    "[DimVia]": 1565,
+    "[DimContexto]": 33,
+    "[DimLocalidade]": 71529
+  },
+  "chaves_sem_correspondencia": {
+    "[sem_data]": 0,
+    "[sem_causa]": 0,
+    "[sem_tipo]": 0,
+    "[sem_via]": 0,
+    "[sem_contexto]": 0,
+    "[sem_localidade]": 0
+  },
+  "relacionamentos": [
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "data",
+      "dimensao": "DimData",
+      "chave_dimensao": "data",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    },
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "id_causa",
+      "dimensao": "DimCausa",
+      "chave_dimensao": "id_causa",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    },
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "id_tipo_acidente",
+      "dimensao": "DimTipoAcidente",
+      "chave_dimensao": "id_tipo_acidente",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    },
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "id_via",
+      "dimensao": "DimVia",
+      "chave_dimensao": "id_via",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    },
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "id_contexto",
+      "dimensao": "DimContexto",
+      "chave_dimensao": "id_contexto",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    },
+    {
+      "fato": "FatoAcidentes",
+      "chave_fato": "id_localidade",
+      "dimensao": "DimLocalidade",
+      "chave_dimensao": "id_localidade",
+      "ativo": true,
+      "cardinalidade_fato": "Many",
+      "cardinalidade_dimensao": "One",
+      "filtro": "OneDirection"
+    }
+  ],
+  "mensal": [
+    {
+      "DimData[mes_num]": 1,
+      "[Acidentes]": 5528,
+      "[Mortos]": 418,
+      "[Vitimas]": 7333
+    },
+    {
+      "DimData[mes_num]": 2,
+      "[Acidentes]": 5287,
+      "[Mortos]": 412,
+      "[Vitimas]": 6386
+    },
+    {
+      "DimData[mes_num]": 3,
+      "[Acidentes]": 5960,
+      "[Mortos]": 462,
+      "[Vitimas]": 7246
+    },
+    {
+      "DimData[mes_num]": 4,
+      "[Acidentes]": 5786,
+      "[Mortos]": 495,
+      "[Vitimas]": 7173
+    },
+    {
+      "DimData[mes_num]": 5,
+      "[Acidentes]": 6096,
+      "[Mortos]": 574,
+      "[Vitimas]": 7408
+    },
+    {
+      "DimData[mes_num]": 6,
+      "[Acidentes]": 6122,
+      "[Mortos]": 528,
+      "[Vitimas]": 7448
+    },
+    {
+      "DimData[mes_num]": 7,
+      "[Acidentes]": 6238,
+      "[Mortos]": 536,
+      "[Vitimas]": 7665
+    },
+    {
+      "DimData[mes_num]": 8,
+      "[Acidentes]": 6246,
+      "[Mortos]": 554,
+      "[Vitimas]": 7560
+    },
+    {
+      "DimData[mes_num]": 9,
+      "[Acidentes]": 6017,
+      "[Mortos]": 500,
+      "[Vitimas]": 7376
+    },
+    {
+      "DimData[mes_num]": 10,
+      "[Acidentes]": 6252,
+      "[Mortos]": 494,
+      "[Vitimas]": 7725
+    },
+    {
+      "DimData[mes_num]": 11,
+      "[Acidentes]": 6209,
+      "[Mortos]": 498,
+      "[Vitimas]": 7601
+    },
+    {
+      "DimData[mes_num]": 12,
+      "[Acidentes]": 6788,
+      "[Mortos]": 572,
+      "[Vitimas]": 8672
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Dashboard Completo PRF 2025 — situação da conversão
+Atualizado: 16/11/2026
+
+RESULTADO: PBIX pronto para envio
+- Arquivo para mandar: Dashboard_Completo_PRF_2025.pbix (dados já embutidos, ~4,4 MB)
+- Originais preservados: pasta Dashboard_Completo_PRF_2025 (.pbip) e Dashboard_Completo_PRF_2025.zip
+
+Validação feita no modelo carregado no Power BI Desktop:
+- Tabelas: FatoAcidentes 72.529 | DimData 365 | DimCausa 69 | DimTipoAcidente 50 | DimVia 1.565 | DimContexto 33 | DimLocalidade 71.529
+- Relacionamentos: 6, todos ativos, nenhuma chave da fato sem correspondência nas dimensões
+- Indicadores: Acidentes 72.529 | Mortos 6.043 | Feridos 83.550 | Acidentes fatais 5.210 | Letalidade 6,74%
+- 8 páginas, 51 visuais: todas as consultas dos visuais executaram e retornaram dados
+
+Observação para quem recebe:
+- Basta abrir o .pbix no Power BI Desktop; os dados já estão no arquivo.
+- Não clicar em "Atualizar": a fonte aponta para o CSV no computador original e daria erro de caminho.

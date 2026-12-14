@@ -1,0 +1,24 @@
+relationship 30be3ace-4537-4239-b1f0-814eb0e141fc
+	fromColumn: FatoAcidentes.data
+	toColumn: DimData.data
+
+relationship 5548afcf-7a95-4cb4-b2d0-b64223f5f9c8
+	fromColumn: FatoAcidentes.id_causa
+	toColumn: DimCausa.id_causa
+
+relationship 7d714c51-43d3-4f11-9763-bcf9dc5da6b7
+	fromColumn: FatoAcidentes.id_tipo_acidente
+	toColumn: DimTipoAcidente.id_tipo_acidente
+
+relationship 8ef9b36b-6712-4899-881a-75f795aa4714
+	fromColumn: FatoAcidentes.id_via
+	toColumn: DimVia.id_via
+
+relationship cd47014e-4ec4-4b23-a640-828e3f1f7743
+	fromColumn: FatoAcidentes.id_contexto
+	toColumn: DimContexto.id_contexto
+
+relationship 5cbed4df-f4b2-4e61-b8d9-a12ac8b19594
+	fromColumn: FatoAcidentes.id_localidade
+	toColumn: DimLocalidade.id_localidade
+

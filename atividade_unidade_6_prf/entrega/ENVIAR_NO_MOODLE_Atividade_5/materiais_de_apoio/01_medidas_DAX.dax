@@ -1,0 +1,41 @@
+// ===== COLUNA CALCULADA (tabela Fatos_acidentes) =====
+// Crie somente se acidente_fatal ainda nao existir
+acidente_fatal = IF ( Fatos_acidentes[mortos] > 0, 1, 0 )
+
+
+// ===== MEDIDAS BASE =====
+Total Acidentes = COUNTROWS ( Fatos_acidentes )
+
+Acidentes Fatais =
+CALCULATE ( [Total Acidentes], Fatos_acidentes[acidente_fatal] = 1 )
+
+% Fatais = DIVIDE ( [Acidentes Fatais], [Total Acidentes] )
+
+Total Mortos = SUM ( Fatos_acidentes[mortos] )
+
+% Fatais Geral =
+CALCULATE ( [% Fatais], ALL ( Fatos_acidentes ) )
+
+
+// ===== AUXILIARES =====
+// Participacao da categoria no total de acidentes (volume relativo)
+% do Total =
+DIVIDE ( [Total Acidentes], CALCULATE ( [Total Acidentes], ALL ( Fatos_acidentes ) ) )
+
+// Diferenca da letalidade em relacao a media geral (em pontos percentuais)
+Delta vs Media = [% Fatais] - [% Fatais Geral]
+
+// Evita conclusoes com amostra pequena (use como filtro visual: = 1)
+Amostra Minima = IF ( [Total Acidentes] >= 30, 1, 0 )
+
+
+// ===== SEGMENTOS CRITICOS (pagina 4) =====
+Segmento Critico =
+IF (
+    [Total Acidentes] >= 50 && [% Fatais] > [% Fatais Geral],
+    "Critico",
+    "Normal"
+)
+
+// Indice de criticidade: volume x letalidade
+Indice Criticidade = [Acidentes Fatais] * [% Fatais]

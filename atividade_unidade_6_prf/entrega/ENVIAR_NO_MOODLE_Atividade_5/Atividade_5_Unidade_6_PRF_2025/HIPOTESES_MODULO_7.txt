@@ -1,0 +1,12 @@
+ATIVIDADE 5 — HIPÓTESES PARA INVESTIGAR NO MÓDULO 7
+Base: registros de acidentes da PRF em 2025.
+
+1. Acidentes registrados na madrugada apresentam percentual de fatalidade maior que os registrados em outras fases do dia.
+2. Em rodovias de pista simples, acidentes em trechos curvos apresentam maior percentual de acidentes graves que em trechos retos.
+3. O percentual de acidentes fatais varia conforme a condição meteorológica, mesmo após comparar tipos de acidente semelhantes.
+4. A combinação entre tipo de acidente e fase do dia está associada a diferentes volumes e proporções de acidentes fatais.
+5. Alguns municípios e rodovias concentram maior número de acidentes fatais; verificar se a concentração persiste após considerar o volume de acidentes do local.
+
+Como testar: comparar contagens e percentuais, aplicar filtros equivalentes, observar o tamanho das amostras e validar resultados com tabelas cruzadas. Trate os itens como hipóteses, não como conclusões causais.
+
+Limitação importante: a base contém acidentes registrados, mas não mede o fluxo de veículos ou a distância percorrida em cada trecho. Portanto, contagens e percentuais descrevem os registros e não estimam, sozinhos, o risco por veículo ou por quilômetro. Municípios ou trechos com poucos registros podem apresentar percentuais instáveis.

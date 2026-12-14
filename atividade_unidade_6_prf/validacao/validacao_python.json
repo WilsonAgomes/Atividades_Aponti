@@ -1,0 +1,42 @@
+{
+  "fonte": "C:\\Users\\ultro\\OneDrive\\Documentos\\GitHub\\Atividades_Aponti\\atividade_unidade_3_prf\\dados_tratados\\base_analitica_prf_2025.csv",
+  "sha256": "4602fe4de6dce2b6a3f380ecd595e3904617cff60cf0128abae78cdf6f15b212",
+  "linhas": 72529,
+  "ids_distintos": 72529,
+  "duplicatas_exatas": 0,
+  "data_min": "2025-01-01",
+  "data_max": "2025-12-31",
+  "nulos_originais": {
+    "regional": 2,
+    "delegacia": 22,
+    "uop": 38
+  },
+  "totais": {
+    "pessoas": 188346,
+    "mortos": 6043,
+    "feridos_leves": 63532,
+    "feridos_graves": 20018,
+    "feridos": 83550,
+    "ilesos": 76406,
+    "ignorados": 28630,
+    "veiculos": 144922,
+    "total_vitimas": 89593,
+    "acidente_fatal": 5210
+  },
+  "dimensoes": {
+    "DimCausa": 69,
+    "DimTipoAcidente": 50,
+    "DimVia": 1565,
+    "DimContexto": 33,
+    "DimLocalidade": 71529,
+    "DimData": 365
+  },
+  "validacoes": {
+    "tipos_datas_horarios": "OK",
+    "ids_unicos": "OK",
+    "feridos_igual_leves_mais_graves": "OK",
+    "total_vitimas": "OK",
+    "acidente_fatal": "OK",
+    "joins_muitos_para_um_sem_perda_ou_multiplicacao": "OK"
+  }
+}

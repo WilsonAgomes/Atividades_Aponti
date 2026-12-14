@@ -1,0 +1,96 @@
+{
+  "position": {
+    "x": 24,
+    "y": 270,
+    "z": 6000,
+    "width": 600,
+    "height": 410,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCausa"
+                    }
+                  },
+                  "Property": "causa_acidente"
+                }
+              },
+              "queryRef": "DimCausa.causa_acidente",
+              "nativeQueryRef": "causa_acidente"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Acidentes Fatais",
+              "nativeQueryRef": "Acidentes Fatais"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoAcidentes"
+                  }
+                },
+                "Property": "Acidentes Fatais"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Acidentes fatais por causa'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "v5000000000000000006"
+}

@@ -1,0 +1,106 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 46.400001525878906
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 420,
+            "y": 280
+          },
+          "nodeIndex": "FatoAcidentes",
+          "size": {
+            "height": 500,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 420,
+            "y": 0
+          },
+          "nodeIndex": "DimData",
+          "size": {
+            "height": 250,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 40,
+            "y": 0
+          },
+          "nodeIndex": "DimCausa",
+          "size": {
+            "height": 150,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 800,
+            "y": 0
+          },
+          "nodeIndex": "DimTipoAcidente",
+          "size": {
+            "height": 190,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 800,
+            "y": 320
+          },
+          "nodeIndex": "DimVia",
+          "size": {
+            "height": 220,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 800,
+            "y": 650
+          },
+          "nodeIndex": "DimContexto",
+          "size": {
+            "height": 180,
+            "width": 280
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 40,
+            "y": 330
+          },
+          "nodeIndex": "DimLocalidade",
+          "size": {
+            "height": 430,
+            "width": 280
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Modelo estrela — PRF 2025",
+      "zoomValue": 50,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Modelo estrela — PRF 2025",
+  "defaultDiagram": "Modelo estrela — PRF 2025"
+}

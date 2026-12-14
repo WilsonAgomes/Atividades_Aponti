@@ -1,0 +1,37 @@
+{
+  "position": {
+    "x": 448,
+    "y": 120,
+    "z": 13000,
+    "width": 384,
+    "height": 130,
+    "tabOrder": 13000
+  },
+  "name": "v4000000000000000013",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Percentual de Acidentes Fatais"
+                }
+              },
+              "queryRef": "FatoAcidentes.Percentual de Acidentes Fatais",
+              "nativeQueryRef": "Percentual de Acidentes Fatais"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

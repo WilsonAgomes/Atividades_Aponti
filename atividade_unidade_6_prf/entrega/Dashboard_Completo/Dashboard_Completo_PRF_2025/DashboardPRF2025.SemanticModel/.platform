@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard PRF 2025 - Modelo Semântico"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9c0c385f-680b-4254-a058-2cf671c68f14"
+  }
+}

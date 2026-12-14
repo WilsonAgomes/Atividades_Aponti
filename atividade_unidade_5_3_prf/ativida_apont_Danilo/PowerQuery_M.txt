@@ -1,0 +1,29 @@
+let
+    Arquivo = Csv.Document(
+        File.Contents("C:\Users\ultro\OneDrive\Documentos\GitHub\Atividades_Aponti\atividade_unidade_5_3_prf\ativida_apont_Danilo\dados_prf_2025.csv"),
+        [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+    ),
+    Cabecalhos = Table.PromoteHeaders(Arquivo, [PromoteAllScalars=true]),
+    Tipos = Table.TransformColumnTypes(Cabecalhos, {
+        {"id", Int64.Type}, {"data_inversa", type text}, {"dia_semana", type text},
+        {"horario", type text}, {"uf", type text}, {"br", type text},
+        {"km", type number}, {"municipio", type text}, {"causa_acidente", type text},
+        {"tipo_acidente", type text}, {"classificacao_acidente", type text},
+        {"fase_dia", type text}, {"sentido_via", type text},
+        {"condicao_metereologica", type text}, {"tipo_pista", type text},
+        {"tracado_via", type text}, {"uso_solo", type text},
+        {"pessoas", Int64.Type}, {"mortos", Int64.Type},
+        {"feridos_leves", Int64.Type}, {"feridos_graves", Int64.Type},
+        {"ilesos", Int64.Type}, {"ignorados", Int64.Type}, {"feridos", Int64.Type},
+        {"veiculos", Int64.Type}, {"latitude", type number}, {"longitude", type number},
+        {"regional", type text}, {"delegacia", type text}, {"uop", type text},
+        {"ano", Int64.Type}, {"mes", Int64.Type}, {"trimestre", Int64.Type},
+        {"dia_semana_num", Int64.Type}, {"fim_de_semana", Int64.Type},
+        {"hora", Int64.Type}, {"turno", type text}, {"faixa_horaria", type text},
+        {"acidente_fatal", Int64.Type}, {"total_vitimas", Int64.Type},
+        {"acidente_grave", Int64.Type}, {"indice_gravidade", Int64.Type},
+        {"br_formatada", type text}, {"chave_localidade", type text}
+    }, "en-US"),
+    Data = Table.AddColumn(Tipos, "Data", each Date.FromText([data_inversa], [Format="yyyy-MM-dd", Culture="en-US"]), type date)
+in
+    Data

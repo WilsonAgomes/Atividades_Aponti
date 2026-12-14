@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ativida_apont_Danilo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1d37a2c3-1324-4af5-a469-275971b4ce18"
+  }
+}

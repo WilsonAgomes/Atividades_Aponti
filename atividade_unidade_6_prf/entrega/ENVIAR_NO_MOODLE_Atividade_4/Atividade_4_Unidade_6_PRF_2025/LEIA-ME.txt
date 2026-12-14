@@ -1,0 +1,15 @@
+ATIVIDADE 4 — UNIDADE 6 | PRIMEIRA VERSÃO DO DASHBOARD PRF 2025
+
+Páginas incluídas:
+1. Visão Geral — cartões de indicadores e tendência mensal de acidentes.
+2. Acidentes Fatais — acidentes fatais por tipo e percentual fatal por fase do dia.
+3. Geográfica — rankings por UF de volume de acidentes e percentual fatal.
+4. Temporal — acidentes por mês, dia da semana e fase do dia.
+
+Cada página contém segmentadores de UF, tipo de acidente e mês. As páginas usam as dimensões e medidas do modelo estrela PRF 2025.
+
+Medidas principais: Total Acidentes, Total Mortos, Total Feridos, Acidentes Fatais, Percentual de Acidentes Fatais e Taxa de Letalidade.
+
+Para abrir: extraia o ZIP, abra Atividade_4_Unidade_6_PRF_2025.pbip no Power BI Desktop e aguarde o carregamento. O ranking por UF atende à opção geográfica do enunciado sem exigir mapa externo.
+
+Se abrir em outro computador, ajuste o parâmetro CaminhoCSV nas configurações do Power Query para o arquivo dados/base_analitica_prf_2025.csv incluído neste pacote.

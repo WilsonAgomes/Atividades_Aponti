@@ -1,0 +1,123 @@
+table Acidentes
+
+	measure 'Total de acidentes' = COUNTROWS(Acidentes)
+		formatString: #,##0
+
+	measure 'Acidentes fatais' = SUM(Acidentes[Acidente fatal])
+		formatString: #,##0
+
+	measure '% de acidentes fatais' = DIVIDE([Acidentes fatais], [Total de acidentes])
+		formatString: 0.00%
+
+	measure 'Total de mortos' = SUM(Acidentes[Mortos])
+		formatString: #,##0
+
+	measure 'Total de feridos' = SUM(Acidentes[Feridos])
+		formatString: #,##0
+
+	measure 'Total de vítimas' = SUM(Acidentes[Total de vítimas])
+		formatString: #,##0
+
+	measure 'Letalidade operacional' = DIVIDE([Total de mortos], [Total de vítimas])
+		formatString: 0.00%
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data
+
+	column 'Dia da semana'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Dia da semana
+
+	column UF
+		dataType: string
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Regional
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Regional
+
+	column BR
+		dataType: string
+		summarizeBy: none
+		sourceColumn: BR
+
+	column 'Tipo de acidente'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de acidente
+
+	column 'Causa do acidente'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Causa do acidente
+
+	column 'Fase do dia'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fase do dia
+
+	column 'Condição meteorológica'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Condição meteorológica
+
+	column 'Tipo de pista'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de pista
+
+	column Mês
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Mês
+
+	column Mortos
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Mortos
+
+	column Feridos
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Feridos
+
+	column 'Total de vítimas'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Total de vítimas
+
+	column 'Acidente fatal'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Acidente fatal
+
+	column 'Fim de semana'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Fim de semana
+
+	partition Acidentes = m
+		mode: import
+		source =
+			let
+			    Arquivo = Csv.Document(File.Contents("C:\Users\ultro\OneDrive\Documentos\GitHub\Atividades_Aponti\atividade_unidade_5_3_prf\ativida_apont_Danilo\dados_prf_2025.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Cabecalhos = Table.PromoteHeaders(Arquivo, [PromoteAllScalars=true]),
+			    Selecionadas = Table.SelectColumns(Cabecalhos, {"data_inversa", "dia_semana", "uf", "regional", "br_formatada", "tipo_acidente", "causa_acidente", "fase_dia", "condicao_metereologica", "tipo_pista", "mes", "mortos", "feridos", "total_vitimas", "acidente_fatal", "fim_de_semana"}),
+			    Tipos = Table.TransformColumnTypes(Selecionadas, {{"dia_semana", type text}, {"uf", type text}, {"regional", type text}, {"br_formatada", type text}, {"tipo_acidente", type text}, {"causa_acidente", type text}, {"fase_dia", type text}, {"condicao_metereologica", type text}, {"tipo_pista", type text}, {"mes", Int64.Type}, {"mortos", Int64.Type}, {"feridos", Int64.Type}, {"total_vitimas", Int64.Type}, {"acidente_fatal", Int64.Type}, {"fim_de_semana", Int64.Type}}),
+			    Data = Table.AddColumn(Tipos, "Data", each Date.FromText([data_inversa], [Format="yyyy-MM-dd", Culture="en-US"]), type date),
+			    SemDataOriginal = Table.RemoveColumns(Data, {"data_inversa"}),
+			    Renomeadas = Table.RenameColumns(SemDataOriginal, {{"dia_semana", "Dia da semana"}, {"uf", "UF"}, {"regional", "Regional"}, {"br_formatada", "BR"}, {"tipo_acidente", "Tipo de acidente"}, {"causa_acidente", "Causa do acidente"}, {"fase_dia", "Fase do dia"}, {"condicao_metereologica", "Condição meteorológica"}, {"tipo_pista", "Tipo de pista"}, {"mes", "Mês"}, {"mortos", "Mortos"}, {"feridos", "Feridos"}, {"total_vitimas", "Total de vítimas"}, {"acidente_fatal", "Acidente fatal"}, {"fim_de_semana", "Fim de semana"}})
+			in
+			    Renomeadas

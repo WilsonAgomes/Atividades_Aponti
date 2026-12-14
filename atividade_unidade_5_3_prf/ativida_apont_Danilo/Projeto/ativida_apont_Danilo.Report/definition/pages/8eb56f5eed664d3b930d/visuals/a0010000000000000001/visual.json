@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a0010000000000000001",
+  "position": {
+    "x": 24,
+    "y": 18,
+    "z": 1000,
+    "width": 1232,
+    "height": 150,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de acidentes"
+                }
+              },
+              "queryRef": "Acidentes.Total de acidentes",
+              "nativeQueryRef": "Total de acidentes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.Acidentes fatais",
+              "nativeQueryRef": "Acidentes fatais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "% de acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.% de acidentes fatais",
+              "nativeQueryRef": "% de acidentes fatais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de mortos"
+                }
+              },
+              "queryRef": "Acidentes.Total de mortos",
+              "nativeQueryRef": "Total de mortos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de feridos"
+                }
+              },
+              "queryRef": "Acidentes.Total de feridos",
+              "nativeQueryRef": "Total de feridos"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

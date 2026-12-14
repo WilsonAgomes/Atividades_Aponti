@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "c0000000000000000002",
+  "position": {
+    "x": 448,
+    "y": 96.0,
+    "z": 2000,
+    "width": 384,
+    "height": 220,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Total Mortos"
+                }
+              },
+              "queryRef": "FatoAcidentes.Total Mortos",
+              "nativeQueryRef": "Total Mortos"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

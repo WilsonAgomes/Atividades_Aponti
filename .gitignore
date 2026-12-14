@@ -216,3 +216,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Materiais que ficam somente no computador: atividades extras, versões e rascunhos
+atividade_unidade_5_2_prf/
+atividade_unidade_5_prf/entrega/extras/
+atividade_unidade_5_prf/entrega/build_extra1.py
+atividade_unidade_5_prf/entrega/_extra1.html
+atividade_unidade_5_prf/entrega/_brief_extra2/
+atividade_unidade_5_prf/_build_extra2/
+atividade_unidade_6_prf/entrega/extras/
+atividade_unidade_6_prf/entrega/versoes_anteriores/
+atividade_unidade_6_2_prf/
+**/versoes_anteriores/
+**/_qa*/
+**/.chart-data-*/
+**/node_modules/
+**/.pbi/
+**/*.inspect.ndjson
+atividade_unidade_4_prf.zip

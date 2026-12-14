@@ -1,0 +1,26 @@
+table DimContexto
+	lineageTag: 011a8ef7-4756-4f57-9ede-ba7d985f9ef6
+
+	column id_contexto
+		dataType: int64
+		isHidden
+		lineageTag: de98ef68-f5dc-488f-ab9f-62264de21326
+		summarizeBy: none
+		sourceColumn: id_contexto
+
+	column fase_dia
+		dataType: string
+		lineageTag: b3c6d5a1-8859-488e-a798-7920c4b528a7
+		summarizeBy: none
+		sourceColumn: fase_dia
+
+	column condicao_meteorologica
+		dataType: string
+		lineageTag: 73ff7bfb-7c51-4eb2-a4ce-24a1b6c8fd76
+		summarizeBy: none
+		sourceColumn: condicao_meteorologica
+
+	partition DimContexto = m
+		mode: import
+		source = qDimContexto
+

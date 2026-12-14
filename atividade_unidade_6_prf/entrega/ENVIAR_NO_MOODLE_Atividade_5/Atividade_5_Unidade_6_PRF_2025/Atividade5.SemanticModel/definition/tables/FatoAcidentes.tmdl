@@ -1,0 +1,219 @@
+/// Uma linha por acidente identificado por id na base analítica tratada PRF 2025. Contagens de vítimas e veículos são aditivas. Horário e indicadores por ocorrência são preservados.
+table FatoAcidentes
+	lineageTag: 95ece08e-f33c-4f4e-8228-2bab9b5c966e
+
+	measure 'Total Acidentes' = COUNTROWS(FatoAcidentes)
+		formatString: #,0
+		lineageTag: d70d3f2a-c08c-416a-9101-817d373e8ae6
+
+	measure 'Total Mortos' = SUM(FatoAcidentes[mortos])
+		formatString: #,0
+		lineageTag: 687c4d34-27c7-40fb-83df-9d31c8a41d64
+
+	measure 'Total Feridos' = SUM(FatoAcidentes[feridos])
+		formatString: #,0
+		lineageTag: 9ccda343-177b-4195-bd03-094bda1c6efd
+
+	measure 'Total Vitimas' = SUM(FatoAcidentes[total_vitimas])
+		formatString: #,0
+		lineageTag: fb747eb2-596e-4bf9-96dd-063aab4e842a
+
+	measure 'Acidentes Fatais' = SUM(FatoAcidentes[acidente_fatal])
+		formatString: #,0
+		lineageTag: 40676543-7d43-4a18-b3e4-a4118fe0bb1f
+
+	measure 'Percentual de Acidentes Fatais' = DIVIDE([Acidentes Fatais], [Total Acidentes])
+		formatString: 0.00%
+		lineageTag: 9bc402f7-d1e9-491a-b01a-76f256144ea6
+
+	measure 'Taxa de Letalidade' = DIVIDE([Total Mortos], [Total Vitimas])
+		formatString: 0.00%
+		lineageTag: f106b1fe-801f-426b-a378-c3aa070c9e81
+
+	column id
+		dataType: int64
+		lineageTag: 35d58272-ad1e-4fa3-b45a-5d6e03b8f2c8
+		summarizeBy: none
+		sourceColumn: id
+
+	column data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: b1263d21-3dc7-4079-8abe-fef23b11ec7f
+		summarizeBy: none
+		sourceColumn: data
+
+	column horario
+		dataType: dateTime
+		formatString: HH:mm:ss
+		lineageTag: eb1c90ca-c220-4006-9693-590adc1ad8c8
+		summarizeBy: none
+		sourceColumn: horario
+
+	column hora
+		dataType: int64
+		lineageTag: 9a860b21-887a-4ddc-be95-b1ac0b90d6b8
+		summarizeBy: none
+		sourceColumn: hora
+
+	column turno
+		dataType: string
+		lineageTag: 589e7c54-dcc4-42e2-a950-9e45343a4c42
+		summarizeBy: none
+		sourceColumn: turno
+
+	column faixa_horaria
+		dataType: string
+		lineageTag: b0ebcd71-a8aa-4c2c-922e-8657d144f29c
+		summarizeBy: none
+		sourceColumn: faixa_horaria
+
+	column id_causa
+		dataType: int64
+		isHidden
+		lineageTag: 02bfb429-2a7c-4656-b36f-65ec6f1c9805
+		summarizeBy: none
+		sourceColumn: id_causa
+
+	column id_tipo_acidente
+		dataType: int64
+		isHidden
+		lineageTag: 4ab689e8-1864-4c64-b8a3-8c5a39013f97
+		summarizeBy: none
+		sourceColumn: id_tipo_acidente
+
+	column id_via
+		dataType: int64
+		isHidden
+		lineageTag: d687c8da-f706-48aa-b5dd-a0e738342165
+		summarizeBy: none
+		sourceColumn: id_via
+
+	column id_contexto
+		dataType: int64
+		isHidden
+		lineageTag: cbf56c2a-7da6-40cf-b385-59a3baf39629
+		summarizeBy: none
+		sourceColumn: id_contexto
+
+	column id_localidade
+		dataType: int64
+		isHidden
+		lineageTag: 3dfab6ef-4128-40d8-8a38-bda22d834c42
+		summarizeBy: none
+		sourceColumn: id_localidade
+
+	column pessoas
+		dataType: int64
+		formatString: #,0
+		lineageTag: afe150b3-ed0a-49dd-b58c-4b9b9ed7514f
+		summarizeBy: sum
+		sourceColumn: pessoas
+
+	column mortos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0dfec6a9-3502-4df9-b48e-baac721d89b1
+		summarizeBy: sum
+		sourceColumn: mortos
+
+	column feridos_leves
+		dataType: int64
+		formatString: #,0
+		lineageTag: efb9c2c0-24e6-45b3-91e0-e49b40e8800e
+		summarizeBy: sum
+		sourceColumn: feridos_leves
+
+	column feridos_graves
+		dataType: int64
+		formatString: #,0
+		lineageTag: 207e811b-0ed6-4d34-9d36-fa79c5945152
+		summarizeBy: sum
+		sourceColumn: feridos_graves
+
+	column ilesos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 629fdd47-ee84-431d-90a9-d830095cc929
+		summarizeBy: sum
+		sourceColumn: ilesos
+
+	column ignorados
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1310c0e2-2cba-40cd-96ca-effe6f8f1a9f
+		summarizeBy: sum
+		sourceColumn: ignorados
+
+	column feridos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9d202f8f-4b71-4ab7-a9bb-04110b8e3fd7
+		summarizeBy: sum
+		sourceColumn: feridos
+
+	column veiculos
+		dataType: int64
+		formatString: #,0
+		lineageTag: bb9b52a5-9cb6-418e-a066-718229f66c4b
+		summarizeBy: sum
+		sourceColumn: veiculos
+
+	column acidente_fatal
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0dc1efb2-60e0-4b01-af0b-a99b5583e8ab
+		summarizeBy: sum
+		sourceColumn: acidente_fatal
+
+	column acidente_grave
+		dataType: int64
+		formatString: #,0
+		lineageTag: eb623c2d-9d62-4854-b06c-14e7f83910ce
+		summarizeBy: sum
+		sourceColumn: acidente_grave
+
+	column total_vitimas
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8aede1a1-586f-4cf7-ba54-ed7ea430a9e2
+		summarizeBy: sum
+		sourceColumn: total_vitimas
+
+	column indice_gravidade
+		dataType: int64
+		lineageTag: 88308575-52e3-4f9c-834c-80b3b6f43f99
+		summarizeBy: none
+		sourceColumn: indice_gravidade
+
+	partition FatoAcidentes = m
+		mode: import
+		source =
+				let
+				    Base = BaseAnalitica,
+				    J0 = Table.NestedJoin(Base, {"causa_acidente"}, qDimCausa, {"causa_acidente"}, "dim", JoinKind.LeftOuter),
+				    E0 = Table.ExpandTableColumn(J0, "dim", {"id_causa"}),
+				    J1 = Table.NestedJoin(E0, {"tipo_acidente", "classificacao_acidente"}, qDimTipoAcidente, {"tipo_acidente", "classificacao_acidente"}, "dim", JoinKind.LeftOuter),
+				    E1 = Table.ExpandTableColumn(J1, "dim", {"id_tipo_acidente"}),
+				    J2 = Table.NestedJoin(E1, {"tipo_pista", "tracado_via", "sentido_via"}, qDimVia, {"tipo_pista", "tracado_via", "sentido_via"}, "dim", JoinKind.LeftOuter),
+				    E2 = Table.ExpandTableColumn(J2, "dim", {"id_via"}),
+				    J3 = Table.NestedJoin(E2, {"fase_dia", "condicao_meteorologica"}, qDimContexto, {"fase_dia", "condicao_meteorologica"}, "dim", JoinKind.LeftOuter),
+				    E3 = Table.ExpandTableColumn(J3, "dim", {"id_contexto"}),
+				    J4 = Table.NestedJoin(E3, {"uf", "municipio", "br", "br_formatada", "km", "latitude", "longitude", "uso_solo", "regional", "delegacia", "uop"}, qDimLocalidade, {"uf", "municipio", "br", "br_formatada", "km", "latitude", "longitude", "uso_solo", "regional", "delegacia", "uop"}, "dim", JoinKind.LeftOuter),
+				    E4 = Table.ExpandTableColumn(J4, "dim", {"id_localidade"}),
+				    Selecionadas = Table.SelectColumns(E4, {"id", "data", "horario", "hora", "turno", "faixa_horaria", "id_causa", "id_tipo_acidente", "id_via", "id_contexto", "id_localidade", "pessoas", "mortos", "feridos_leves", "feridos_graves", "ilesos", "ignorados", "feridos", "veiculos", "acidente_fatal", "acidente_grave", "total_vitimas", "indice_gravidade"})
+				in
+				    Selecionadas
+
+
+
+
+	measure 'Acidentes Graves' = SUM(FatoAcidentes[acidente_grave])
+		formatString: #,##0
+		lineageTag: b5a00005-0000-4000-8000-000000000001
+
+	measure 'Percentual de Acidentes Graves' = DIVIDE([Acidentes Graves], [Total Acidentes])
+		formatString: 0.00%
+		lineageTag: b5a00005-0000-4000-8000-000000000002
+
+

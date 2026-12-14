@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "c0010000000000000001",
+  "position": {
+    "x": 24,
+    "y": 24,
+    "z": 1000,
+    "width": 600,
+    "height": 640,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "UF"
+                }
+              },
+              "queryRef": "Acidentes.UF",
+              "nativeQueryRef": "UF"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de acidentes"
+                }
+              },
+              "queryRef": "Acidentes.Total de acidentes",
+              "nativeQueryRef": "Total de acidentes"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.Acidentes fatais",
+              "nativeQueryRef": "Acidentes fatais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "% de acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.% de acidentes fatais",
+              "nativeQueryRef": "% de acidentes fatais"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Acidentes"
+                  }
+                },
+                "Property": "Total de acidentes"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    }
+  }
+}

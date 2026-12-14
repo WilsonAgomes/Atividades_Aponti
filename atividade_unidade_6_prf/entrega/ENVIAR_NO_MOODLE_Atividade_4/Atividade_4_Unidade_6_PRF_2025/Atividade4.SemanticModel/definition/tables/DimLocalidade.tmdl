@@ -1,0 +1,81 @@
+/// Localização geográfica detalhada e unidade administrativa da ocorrência. Coordenadas e km preservados; ausência administrativa identificada como NÃO INFORMADO.
+table DimLocalidade
+	lineageTag: 219d0c5c-ee9a-422b-9bc0-a5474255017b
+
+	column id_localidade
+		dataType: int64
+		isHidden
+		lineageTag: e98b0448-0d3a-4ee4-961e-dabc5189378b
+		summarizeBy: none
+		sourceColumn: id_localidade
+
+	column uf
+		dataType: string
+		lineageTag: f907f768-517f-4f56-aec1-f11d78761a81
+		summarizeBy: none
+		sourceColumn: uf
+
+	column municipio
+		dataType: string
+		lineageTag: 5078907f-836a-444c-82e0-48380128ce44
+		summarizeBy: none
+		sourceColumn: municipio
+
+	column br
+		dataType: int64
+		lineageTag: e9460360-71aa-4865-9d8b-1ab12b1ec1a3
+		summarizeBy: none
+		sourceColumn: br
+
+	column br_formatada
+		dataType: string
+		lineageTag: 9043d467-7b10-4e82-a4f3-73343513f8bb
+		summarizeBy: none
+		sourceColumn: br_formatada
+
+	column km
+		dataType: double
+		lineageTag: 318f7a86-c897-41a5-8565-b0b568a3208d
+		summarizeBy: none
+		sourceColumn: km
+
+	column latitude
+		dataType: double
+		lineageTag: 7cc923bb-a177-42b1-a4d8-073c9d60b7ce
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: c5ce21c6-cfc1-4b12-b9d6-87750fb2177c
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column uso_solo
+		dataType: string
+		lineageTag: aaf49877-3619-46f0-a734-28da8dab1e5d
+		summarizeBy: none
+		sourceColumn: uso_solo
+
+	column regional
+		dataType: string
+		lineageTag: 539ba234-fe8c-413f-b6d0-43a6bec83073
+		summarizeBy: none
+		sourceColumn: regional
+
+	column delegacia
+		dataType: string
+		lineageTag: 78ed22d6-64fd-46d2-ae8e-6ae983183345
+		summarizeBy: none
+		sourceColumn: delegacia
+
+	column uop
+		dataType: string
+		lineageTag: 2571936c-6481-4dec-b305-f3fd6b08d8e2
+		summarizeBy: none
+		sourceColumn: uop
+
+	partition DimLocalidade = m
+		mode: import
+		source = qDimLocalidade
+

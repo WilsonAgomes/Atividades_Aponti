@@ -1,0 +1,26 @@
+table DimTipoAcidente
+	lineageTag: 40e53da2-8691-4afb-89de-604ea6973438
+
+	column id_tipo_acidente
+		dataType: int64
+		isHidden
+		lineageTag: 980a6780-6b0b-496a-88b2-eb9ddbc23bd1
+		summarizeBy: none
+		sourceColumn: id_tipo_acidente
+
+	column tipo_acidente
+		dataType: string
+		lineageTag: bcd005f3-21a9-4767-936b-0d80ef238f05
+		summarizeBy: none
+		sourceColumn: tipo_acidente
+
+	column classificacao_acidente
+		dataType: string
+		lineageTag: fa2b422a-e647-4a13-9fd3-71d20cd55de8
+		summarizeBy: none
+		sourceColumn: classificacao_acidente
+
+	partition DimTipoAcidente = m
+		mode: import
+		source = qDimTipoAcidente
+

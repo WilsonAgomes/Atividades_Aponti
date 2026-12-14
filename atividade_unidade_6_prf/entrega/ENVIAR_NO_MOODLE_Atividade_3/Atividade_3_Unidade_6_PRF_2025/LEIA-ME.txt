@@ -1,0 +1,28 @@
+ATIVIDADE 3 — UNIDADE 6 | MEDIDAS DAX PRF 2025
+
+O projeto de Power BI contém seis cartões com as medidas solicitadas e um modelo importado baseado na base analítica PRF 2025.
+
+Medidas incluídas:
+- Total Acidentes
+- Total Mortos
+- Total Feridos
+- Acidentes Fatais
+- Percentual de Acidentes Fatais
+- Taxa de Letalidade
+
+Resultados conferidos na base:
+- Total de acidentes: 72.529
+- Total de mortos: 6.043
+- Total de feridos: 83.550
+- Acidentes fatais: 5.210
+- Percentual de acidentes fatais: 7,18%
+- Taxa de letalidade: 6,74%
+
+A taxa de letalidade foi calculada como mortos / total de vítimas. Total de vítimas inclui mortos, feridos leves e feridos graves; não inclui ilesos ou ignorados. O percentual de acidentes fatais é outra medida: acidentes com ao menos uma morte / total de acidentes.
+
+Conteúdo:
+- Atividade_3_Unidade_6_PRF_2025.pbip e as pastas Atividade3.Report / Atividade3.SemanticModel: projeto Power BI editável com seis cartões.
+- Atividade_3_Unidade_6_PRF_2025.dax: medidas utilizadas.
+- dados/base_analitica_prf_2025.csv: base usada para carregar o modelo.
+
+Para abrir, extraia a pasta e abra o arquivo .pbip no Power BI Desktop. Se abrir em outro computador, ajuste o parâmetro CaminhoCSV para o CSV incluído na pasta dados. O PBIP é um projeto editável; o Power BI Desktop pode salvá-lo como .pbix pelo menu Arquivo > Salvar como.

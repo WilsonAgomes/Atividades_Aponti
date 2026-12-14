@@ -1,0 +1,1 @@
+APROVADO: totais globais e 12 meses iguais em Python e Power BI. IDs unicos. Seis relacionamentos ativos 1:N. Zero chaves sem correspondencia. Contagens das dimensoes iguais.

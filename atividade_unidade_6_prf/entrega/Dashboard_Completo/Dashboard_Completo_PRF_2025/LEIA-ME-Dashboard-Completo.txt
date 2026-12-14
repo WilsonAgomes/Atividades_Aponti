@@ -1,0 +1,10 @@
+DASHBOARD PRF 2025 — ENTREGA COMPLETA
+
+Projeto Power BI com oito páginas: Visão Geral, Acidentes Fatais, Geográfica, Temporal, Causas e Tipos, Fatores da Gravidade, Cruzamentos com Acidente Fatal e Segmentos Críticos. O painel oferece filtros de UF, BR e mês, além de navegação pelas abas das páginas.
+
+ABRIR E ATUALIZAR
+1. Extraia a pasta Dashboard_Completo_PRF_2025 do ZIP.
+2. Abra Dashboard_Completo_PRF_2025.pbip no Power BI Desktop.
+3. O CSV está em dados\base_analitica_prf_2025.csv. Se o ZIP for extraído em outro computador ou local, no Power Query acesse Página Inicial > Gerenciar Parâmetros > CaminhoCSV e indique o CSV extraído; depois use Fechar e Aplicar e salve.
+
+Este pacote contém um projeto PBIP (relatório e modelo semântico), não um PBIX. Inclui o CSV para atualização da fonte. Arquivos de cache e configurações locais do Power BI foram omitidos.

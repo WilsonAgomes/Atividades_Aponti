@@ -1,0 +1,69 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a0010000000000000002",
+  "position": {
+    "x": 24,
+    "y": 184,
+    "z": 2000,
+    "width": 770,
+    "height": 500,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Data"
+                }
+              },
+              "queryRef": "Acidentes.Data",
+              "nativeQueryRef": "Data"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Total de acidentes"
+                }
+              },
+              "queryRef": "Acidentes.Total de acidentes",
+              "nativeQueryRef": "Total de acidentes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Acidentes"
+                    }
+                  },
+                  "Property": "Acidentes fatais"
+                }
+              },
+              "queryRef": "Acidentes.Acidentes fatais",
+              "nativeQueryRef": "Acidentes fatais"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

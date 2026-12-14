@@ -1,0 +1,19 @@
+Total de acidentes = COUNTROWS('Acidentes')
+
+Acidentes fatais = SUM('Acidentes'[acidente_fatal])
+
+% de acidentes fatais = DIVIDE([Acidentes fatais], [Total de acidentes])
+
+Total de mortos = SUM('Acidentes'[mortos])
+
+Total de feridos = SUM('Acidentes'[feridos])
+
+Total de vítimas = SUM('Acidentes'[total_vitimas])
+
+Letalidade operacional = DIVIDE([Total de mortos], [Total de vítimas])
+
+Acidentes no fim de semana = CALCULATE([Total de acidentes], 'Acidentes'[fim_de_semana] = 1)
+
+% fatais no fim de semana = DIVIDE([Acidentes fatais no fim de semana], [Acidentes no fim de semana])
+
+Acidentes fatais no fim de semana = CALCULATE([Acidentes fatais], 'Acidentes'[fim_de_semana] = 1)

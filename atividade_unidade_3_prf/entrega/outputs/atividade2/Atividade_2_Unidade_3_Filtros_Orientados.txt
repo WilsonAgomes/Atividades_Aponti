@@ -1,0 +1,26 @@
+Atividade 2: Filtros Orientados
+Aluno: Wilson Antonio Gomes
+Curso: Análise de Dados — Aponti Academy
+Professor: Danilo Cavalcanti
+
+Foram selecionados os acidentes com mortos > 0 e ordenadas as categorias pela quantidade de ocorrências, da maior para a menor. O recorte reúne 5.210 acidentes fatais. Os números abaixo representam acidentes, não pessoas mortas.
+
+1. UF
+Observado nos dados: Minas Gerais apresentou 647 acidentes fatais, seguido do Paraná, com 511, e da Bahia, com 476. MG teve a maior contagem entre as UFs.
+Hipótese a investigar: o volume de tráfego e a extensão das rodovias podem contribuir para essa diferença. A contagem, sozinha, não mostra que dirigir em MG seja mais arriscado.
+
+2. BR
+Observado nos dados: a BR-101 registrou 682 acidentes fatais, a BR-116 teve 638 e a BR-153 teve 226. A BR-101 liderou a contagem por rodovia.
+Hipótese a investigar: diferenças de circulação e das características dos trechos podem estar associadas à concentração. É necessário comparar esses fatores antes de atribuir maior risco a uma BR.
+
+3. Causa registrada
+Observado nos dados: “Ausência de reação do condutor” apareceu em 779 acidentes fatais, “Transitar na contramão” em 736 e “Reação tardia ou ineficiente do condutor” em 528. Essas foram as três causas registradas mais frequentes nesse recorte.
+Hipótese a investigar: condições de visibilidade ou atenção podem estar associadas às ocorrências sem reação. A categoria registrada não permite afirmar, por si só, o motivo da ausência de reação.
+
+4. Tipo de acidente
+Observado nos dados: colisão frontal foi o tipo mais frequente entre os acidentes fatais, com 1.396 ocorrências, seguido de atropelamento de pedestre, com 902, e colisão traseira, com 619.
+Hipótese a investigar: colisões frontais podem apresentar maior proporção de desfechos fatais. Para verificar isso, é preciso comparar os acidentes fatais com o total de acidentes de cada tipo.
+
+5. Condição meteorológica
+Observado nos dados: céu claro foi registrado em 3.419 acidentes fatais, condição nublada em 830 e chuva em 402. Céu claro foi a condição mais frequente no recorte.
+Hipótese a investigar: esse resultado pode refletir maior tempo de circulação sob céu claro. Sem informações sobre a exposição a cada condição, não é possível concluir que céu claro aumente o risco ou que chuva seja mais segura.

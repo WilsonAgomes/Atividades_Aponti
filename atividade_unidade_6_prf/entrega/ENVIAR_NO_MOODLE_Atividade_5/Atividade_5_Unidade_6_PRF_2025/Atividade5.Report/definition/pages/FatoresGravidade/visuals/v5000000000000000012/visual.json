@@ -1,0 +1,115 @@
+{
+  "position": {
+    "x": 650,
+    "y": 120,
+    "z": 12000,
+    "width": 606,
+    "height": 540,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimVia"
+                    }
+                  },
+                  "Property": "tipo_pista"
+                }
+              },
+              "queryRef": "DimVia.tipo_pista",
+              "nativeQueryRef": "tipo_pista"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAcidentes"
+                    }
+                  },
+                  "Property": "Percentual de Acidentes Graves"
+                }
+              },
+              "queryRef": "FatoAcidentes.Percentual de Acidentes Graves",
+              "nativeQueryRef": "Percentual de Acidentes Graves"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimVia"
+                    }
+                  },
+                  "Property": "tracado_via"
+                }
+              },
+              "queryRef": "DimVia.tracado_via",
+              "nativeQueryRef": "tracado_via"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoAcidentes"
+                  }
+                },
+                "Property": "Percentual de Acidentes Graves"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Acidentes graves por tipo de pista e traçado'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "v5000000000000000012"
+}
+

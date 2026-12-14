@@ -1,0 +1,34 @@
+ATIVIDADE 6 — TORNAR O DASHBOARD NAVEGÁVEL
+
+Arquivo de abertura: Atividade_6_Unidade_6_PRF_2025.pbip
+Formato: projeto Power BI (PBIP), acompanhado do modelo semântico e do CSV base_analitica_prf_2025.csv.
+
+Páginas incluídas (na ordem das abas):
+1. Visão Geral — cartões de acidentes, mortos, feridos e fatais; evolução mensal.
+2. Acidentes Fatais — indicadores de fatalidade e letalidade por tipo e fase do dia.
+3. Geográfica — volume e percentual fatal por UF.
+4. Temporal — acidentes por mês, dia da semana e fase do dia.
+5. Causas e Tipos — fatalidades por causa e percentual fatal por tipo.
+6. Fatores de Gravidade — percentual fatal por fase do dia e acidentes graves por tipo de pista.
+7. Cruzamentos Fatais — cruzamentos entre causa/tipo e fase do dia.
+8. Segmentos Críticos — municípios e rodovias com mais ocorrências fatais.
+
+Navegação e filtros:
+- Use as abas das páginas do Power BI para trocar de painel. A ordem das abas funciona como o menu simples de navegação.
+- Cada página tem segmentadores de UF, BR e mês.
+- Os gráficos usam as interações padrão de filtro do Power BI, e as medidas dos cartões são calculadas no contexto dos filtros selecionados.
+- No modo de edição do Power BI Desktop, use Ctrl+clique numa aba para navegar; em leitura, clique normalmente.
+
+Como interpretar os cartões da Visão Geral:
+- Acidentes: contagem de linhas/ocorrências na tabela fato.
+- Mortos: soma da coluna mortos.
+- Feridos: soma da coluna feridos.
+- Fatais: soma do indicador binário acidente_fatal.
+
+Abrir e atualizar:
+1. Abra o arquivo .pbip no Power BI Desktop.
+2. Se o projeto estiver em outra pasta/computador, abra Transformar dados > Gerenciar Parâmetros > CaminhoCSV e aponte para dados\base_analitica_prf_2025.csv.
+3. Atualize os dados. O projeto contém o CSV; não depende da pasta original de trabalho.
+4. Para gerar PBIX no Power BI Desktop, use Arquivo > Salvar como e escolha Projeto do Power BI (.pbix).
+
+Observação: este pacote é PBIP e inclui a fonte de dados. A exportação para PBIX precisa ser feita pelo Power BI Desktop; a tentativa nesta sessão ficou impedida por falha de memória/inicialização do Power BI.

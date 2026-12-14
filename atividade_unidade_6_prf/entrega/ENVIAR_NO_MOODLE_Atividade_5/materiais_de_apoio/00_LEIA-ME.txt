@@ -1,0 +1,19 @@
+ATIVIDADE 5 - UNIDADE 6 - Paginas Analiticas Orientadas ao Alvo
+Vencimento: terca-feira, 27 out. 2026, 00:00
+
+CONTEUDO DO PACOTE
+01_medidas_DAX.dax            -> medidas e colunas para colar no Power BI
+02_passo_a_passo_paginas.md   -> roteiro das 4 paginas (passos 1 a 5)
+03_hipoteses_modulo7.md       -> modelo para registrar 3 a 5 hipoteses (passo 6)
+04_checklist_entrega.md       -> conferencia final antes do envio
+
+COMO USAR
+1. Extraia o ZIP na pasta de correlacao.
+2. Abra o seu .pbix (fatos_dimensoes) no Power BI Desktop.
+3. Cole as medidas (arquivo 01), monte as paginas (arquivo 02).
+4. Preencha as hipoteses (arquivo 03) e confira (arquivo 04).
+5. Salve o .pbix e envie em "Adicionar envio" na plataforma.
+
+OBSERVACAO: os nomes de colunas sao suposicoes baseadas no datatran
+(causa_acidente, tipo_acidente, fase_dia, condicao_metereologica, tipo_pista,
+tracado_via, dia_semana, uf, br, km, mortos). Ajuste para os nomes do seu modelo.

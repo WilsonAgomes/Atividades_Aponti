@@ -8,6 +8,10 @@ Repositório com as atividades práticas desenvolvidas no curso de **Análise de
 | **Professor** | Danilo Cavalcanti |
 | **Curso** | Análise de Dados |
 
+**Comece por:** [Guia rápido para localizar as atividades e entregas](GUIA_DO_PROFESSOR.md).
+
+As atividades extras, o Pitch e a Extra 2 da Unidade 7 ficam somente no notebook e não fazem parte desta publicação.
+
 ---
 
 ## 📌 Sobre o repositório
@@ -28,13 +32,14 @@ Além do aprendizado acadêmico, o repositório tem como objetivo demonstrar a e
 
 | Unidade | Descrição | Tecnologias |
 | :---: |---|---|
-| [**01**](atividade_unidade_1_prf/README.md) | Dashboard com os principais indicadores dos acidentes da PRF em 2025. | Excel |
-| [**02**](atividade_unidade_2_prf/README.md) | Consultas e análises exploratórias, incluindo agregações, cruzamentos e cálculo de *lift*. | SQL · SQLite |
-| [**03**](atividade_unidade_3_prf/README.md) | Limpeza, padronização e preparação das bases analítica e modelável. | Python · Pandas · Jupyter |
-| [**04**](atividade_unidade_4_prf/README.md) | Análise de indicadores, gravidade, letalidade e cruzamentos entre variáveis. | Excel |
-| [**05**](atividade_unidade_5_prf/README.md) | Análise exploratória e visualização dos dados como extensão complementar em Python. | Python · Pandas · NumPy · Matplotlib |
-| [**05.2**](atividade_unidade_5_2_prf/README.md) | Frequências e rankings de acidentes por UF, tipo de acidente e fase do dia. | Python · Pandas · Jupyter |
-| [**05.3**](atividade_unidade_5_3_prf/README.md) | Análise exploratória aprofundada dos padrões associados aos acidentes fatais, incluindo indicadores, rankings, séries temporais, análises bivariadas, cruzamentos de fatores, correlações, hipóteses e limitações. | Python · Pandas · NumPy · Matplotlib · Jupyter |
+| [**01**](atividade_unidade_1_prf/README.md) | Hipóteses, decisão analítica, classificação de variáveis, mapa CRISP-DM e perguntas mensuráveis. | Excel · Word |
+| [**02**](atividade_unidade_2_prf/README.md) | Inventário de dados, filtros, tabelas dinâmicas, painel visual e síntese interpretativa. | Excel · SQL |
+| **03** ([arquivos da entrega](atividade_unidade_3_prf/entrega/outputs/)) | Importação, filtros, indicadores, cruzamentos e exportação de consultas. | DuckDB · SQL |
+| [**04**](atividade_unidade_4_prf/README.md) | Etapas 1–5 da análise exploratória de dados da PRF 2025. | Excel · Word · PDF |
+| [**05**](atividade_unidade_5_prf/README.md) | Relatório de EDA, etapas 1–5. | Python · Pandas · NumPy · Matplotlib |
+| [**05.3**](atividade_unidade_5_3_prf/README.md) | Projeto complementar de EDA aprofundada sobre acidentes fatais. | Python · Pandas · NumPy · Matplotlib · Word |
+| **06** ([guia de entregas](GUIA_DO_PROFESSOR.md)) | Importação validada, medidas DAX, páginas analíticas e dashboard navegável. | Power BI · DAX |
+| **07** ([guia de entregas](GUIA_DO_PROFESSOR.md#unidade-7-e-demais-materiais)) | O índice registra as atividades da unidade sem presumir conclusão pelo Moodle; os arquivos finais de Pitch/Extra 2 não foram localizados nesta cópia do repositório. | Power BI · DAX |
 
 ## 🔎 Unidade 05.3 — Análise Exploratória de Dados
 

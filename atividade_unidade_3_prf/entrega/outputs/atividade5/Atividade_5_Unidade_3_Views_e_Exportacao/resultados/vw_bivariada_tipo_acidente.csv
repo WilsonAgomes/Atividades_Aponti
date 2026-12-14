@@ -1,0 +1,18 @@
+﻿tipo_acidente;total_acidentes;acidentes_fatais;total_mortes;taxa_fatal_pct;acidentes_nao_fatais
+Atropelamento de Pedestre;3057;902;919;29,51;2155
+Colisão frontal;4739;1396;1863;29,46;3343
+Colisão lateral sentido oposto;2152;212;255;9,85;1940
+Eventos atípicos;287;23;24;8,01;264
+Atropelamento de Animal;1133;68;74;6,0;1065
+Saída de leito carroçável;10209;605;700;5,93;9604
+Colisão com objeto;5109;297;323;5,81;4812
+Capotamento;1373;63;74;4,59;1310
+Colisão transversal;9306;427;481;4,59;8879
+Colisão traseira;14360;619;683;4,31;13741
+Tombamento;6351;268;293;4,22;6083
+Derramamento de carga;107;3;3;2,8;104
+Colisão lateral mesmo sentido;7885;212;228;2,69;7673
+Queda de ocupante de veículo;3450;87;89;2,52;3363
+Engavetamento;1233;28;34;2,27;1205
+Incêndio;1771;0;0;0,0;1771
+Sinistro pessoal de trânsito;7;0;0;0,0;7

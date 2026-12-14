@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Atividade_5_Unidade_6_PRF_2025"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c3170e96-7a08-4f65-93cd-4bf8d374f02b"
+  }
+}
