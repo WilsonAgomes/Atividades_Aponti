@@ -38,7 +38,16 @@ As atividades extras da Unidade 6 também ficam no notebook e foram excluídas d
 
 ## Unidade 7 e demais materiais
 
-- A apresentação Pitch e a Extra 2 da Unidade 7 ficam somente no notebook e foram excluídas desta publicação. A pasta antes chamada `atividade_unidade_7_prf` continha materiais de apoio da Atividade 5 da Unidade 6, conforme o próprio `00_LEIA-ME.txt`; eles estão junto dessa atividade.
+| Atividade | Arquivo/pasta de entrega |
+|---|---|
+| 1 — Auditoria da Base Modelável | [Tabela de decisões](atividade_unidade_7_prf/entrega/outputs/atividade1/Atividade_1_Unidade_7_Tabela_de_Decisoes.xlsx) e [notebook](atividade_unidade_7_prf/entrega/outputs/atividade1/Atividade_1_Unidade_7_Auditoria_da_Base_Modelavel.ipynb); resumo no [README da unidade](atividade_unidade_7_prf/README.md). |
+| 2 — Treinar a Primeira Árvore | [Notebook comentado](atividade_unidade_7_prf/entrega/outputs/atividade2/Atividade_2_Unidade_7_Treinar_a_Primeira_Arvore.ipynb) e [imagem da árvore](atividade_unidade_7_prf/entrega/outputs/atividade2/Atividade_2_Unidade_7_Arvore_de_Decisao.png); métricas e modelo na mesma pasta. |
+| 3 — Avaliar o Modelo | [Notebook com a avaliação](atividade_unidade_7_prf/entrega/outputs/atividade3/Atividade_3_Unidade_7_Avaliar_o_Modelo.ipynb) e [matriz de confusão](atividade_unidade_7_prf/entrega/outputs/atividade3/Atividade_3_Unidade_7_Matriz_de_Confusao.png); relatório de classificação em CSV na mesma pasta. |
+| 4 — Extrair e Ranquear Regras | [Tabela de regras](atividade_unidade_7_prf/entrega/outputs/atividade4/Atividade_4_Unidade_7_Tabela_de_Regras.xlsx) e [notebook](atividade_unidade_7_prf/entrega/outputs/atividade4/Atividade_4_Unidade_7_Extrair_e_Ranquear_Regras.ipynb). |
+| 5 — EDA versus Regras da Árvore | [Quadro EDA × árvore](atividade_unidade_7_prf/entrega/outputs/atividade5/Atividade_5_Unidade_7_Quadro_EDA_x_Arvore.xlsx) e [notebook](atividade_unidade_7_prf/entrega/outputs/atividade5/Atividade_5_Unidade_7_EDA_versus_Regras_da_Arvore.ipynb). |
+
+- A apresentação Pitch e a Extra 2 da Unidade 7 ficam somente no notebook e foram excluídas desta publicação.
+- A pasta `atividade_unidade_7_prf` atual contém as atividades da Unidade 7. Uma pasta anterior com o mesmo nome guardava materiais de apoio da Atividade 5 da Unidade 6, que hoje estão junto dessa atividade.
 - [Atividade introdutória de árvore de decisão](atividade_arvore_decisao_prf_2025/Atividade_Introdutoria_Arvore_de_Decisao_PRF_2025.docx).
 
 ## Convenção de pastas

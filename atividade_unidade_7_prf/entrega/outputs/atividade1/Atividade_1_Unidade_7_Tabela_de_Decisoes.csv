@@ -1,0 +1,31 @@
+﻿Variável;Decisão (manter/remover);Justificativa
+acidente_fatal;manter (y);Variável-alvo: 1 quando houve ao menos um morto (mortos >= 1). Conferida em todas as 72.529 linhas. Fica em y, nunca em X.
+uf;manter;Localização da ocorrência, conhecida antes do desfecho. 27 valores, sem ausências.
+br_formatada;manter;Rodovia da ocorrência, conhecida antes do desfecho. 115 valores, sem ausências.
+municipio;remover;Não revela o desfecho, mas tem 1.844 valores e muitos com poucos casos (38 municípios têm até 3 acidentes, todos fatais): a árvore tenderia a decorar esses casos. A localização fica representada por uf e br_formatada.
+mes;manter;Momento da ocorrência (1 a 12), conhecido antes do desfecho.
+trimestre;remover;Redundante: calculado a partir de mes (relação exata conferida).
+dia_semana;remover;Redundante: é o texto de dia_semana_num (correspondência 1 para 1 conferida).
+dia_semana_num;manter;Dia da semana (0 = segunda a 6 = domingo), conhecido antes do desfecho.
+fim_de_semana;remover;Redundante: é 1 exatamente quando dia_semana_num é 5 ou 6.
+hora;manter;Hora da ocorrência (0 a 23), conhecida antes do desfecho. Representa o horário com mais detalhe.
+faixa_horaria;remover;Redundante: agrupamento de hora em faixas (relação exata conferida).
+turno;remover;Redundante: agrupamento de hora em turnos (relação exata conferida).
+fase_dia;manter;"Condição de luminosidade registrada pela PRF; não é derivada de hora e não depende do desfecho."
+causa_acidente;manter;"Descreve como o acidente ocorreu, não o resultado. Atenção: é registrada após o fato; a maior taxa de fatalidade por causa é 55,8% (suicídio presumido) e nenhuma causa tem 100%, então não separa o alvo."
+tipo_acidente;manter;"Descreve a dinâmica do acidente, não o resultado. Atenção: registrada após o fato; maior taxa por tipo é 29,5% (atropelamento de pedestre e colisão frontal), sem separar o alvo."
+condicao_metereologica;manter;Condição do tempo no momento do acidente. 1.000 registros IGNORADO mantidos como categoria própria.
+tipo_pista;manter;Característica da via (simples, dupla, múltipla), anterior ao desfecho.
+tracado_via;manter;"Característica da via, anterior ao desfecho. Atenção: 605 combinações (ex.: RETA;DECLIVE), 17 delas com um único acidente fatal; recomenda-se desmembrar em indicadores (reta, curva, declive etc.) na modelagem."
+uso_solo;manter;Indica área urbana (SIM) ou rural (NÃO), anterior ao desfecho.
+mortos;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): define o alvo (acidente_fatal = mortos >= 1).
+feridos_leves;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): contagem de vítimas, só conhecida após o acidente.
+feridos_graves;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): contagem de vítimas, só conhecida após o acidente.
+feridos;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): soma de feridos leves e graves.
+ilesos;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): contagem de envolvidos por resultado, só conhecida após o acidente.
+ignorados;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): contagem de envolvidos com estado desconhecido, registrada após o acidente.
+pessoas;remover;"Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): igual a mortos + feridos + ilesos + ignorados em 94,7% das linhas; removida por cautela."
+classificacao_acidente;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): 'COM VÍTIMAS FATAIS' só aparece em acidentes fatais e cobre 5.209 dos 5.210 (o restante está como IGNORADO).
+total_vitimas;remover;"Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): mortos + feridos leves + feridos graves; inclui os mortos."
+acidente_grave;remover;Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): vale 1 em todos os acidentes fatais.
+indice_gravidade;remover;"Coluna da base analítica, já fora da base modelável. Revela o desfecho (vazamento): mortos*3 + feridos_graves*2 + feridos_leves; inclui os mortos."

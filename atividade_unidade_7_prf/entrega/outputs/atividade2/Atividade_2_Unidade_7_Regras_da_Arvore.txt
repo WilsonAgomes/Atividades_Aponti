@@ -1,0 +1,43 @@
+|--- tipo_acidente = COLISÃO FRONTAL <= 0.5
+|   |--- tipo_acidente = ATROPELAMENTO DE PEDESTRE <= 0.5
+|   |   |--- uso_solo = NÃO <= 0.5
+|   |   |   |--- hora <= 5.5
+|   |   |   |   |--- class: Não fatal
+|   |   |   |--- hora >  5.5
+|   |   |   |   |--- class: Não fatal
+|   |   |--- uso_solo = NÃO >  0.5
+|   |   |   |--- tipo_pista = SIMPLES <= 0.5
+|   |   |   |   |--- class: Não fatal
+|   |   |   |--- tipo_pista = SIMPLES >  0.5
+|   |   |   |   |--- class: Fatal
+|   |--- tipo_acidente = ATROPELAMENTO DE PEDESTRE >  0.5
+|   |   |--- fase_dia = PLENO DIA <= 0.5
+|   |   |   |--- uso_solo = SIM <= 0.5
+|   |   |   |   |--- class: Fatal
+|   |   |   |--- uso_solo = SIM >  0.5
+|   |   |   |   |--- class: Fatal
+|   |   |--- fase_dia = PLENO DIA >  0.5
+|   |   |   |--- uso_solo = NÃO <= 0.5
+|   |   |   |   |--- class: Fatal
+|   |   |   |--- uso_solo = NÃO >  0.5
+|   |   |   |   |--- class: Fatal
+|--- tipo_acidente = COLISÃO FRONTAL >  0.5
+|   |--- uso_solo = NÃO <= 0.5
+|   |   |--- causa_acidente = ACESSAR A VIA SEM OBSERVAR A PRESENÇA DOS OUTROS VEÍCULOS <= 0.5
+|   |   |   |--- tipo_pista = SIMPLES <= 0.5
+|   |   |   |   |--- class: Fatal
+|   |   |   |--- tipo_pista = SIMPLES >  0.5
+|   |   |   |   |--- class: Fatal
+|   |   |--- causa_acidente = ACESSAR A VIA SEM OBSERVAR A PRESENÇA DOS OUTROS VEÍCULOS >  0.5
+|   |   |   |--- class: Não fatal
+|   |--- uso_solo = NÃO >  0.5
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO <= 0.5
+|   |   |   |--- uf = SC <= 0.5
+|   |   |   |   |--- class: Fatal
+|   |   |   |--- uf = SC >  0.5
+|   |   |   |   |--- class: Fatal
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO >  0.5
+|   |   |   |--- tracado_RETA <= 0.5
+|   |   |   |   |--- class: Fatal
+|   |   |   |--- tracado_RETA >  0.5
+|   |   |   |   |--- class: Fatal

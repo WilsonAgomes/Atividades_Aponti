@@ -39,7 +39,7 @@ Além do aprendizado acadêmico, o repositório tem como objetivo demonstrar a e
 | [**05**](atividade_unidade_5_prf/README.md) | Relatório de EDA, etapas 1–5. | Python · Pandas · NumPy · Matplotlib |
 | [**05.3**](atividade_unidade_5_3_prf/README.md) | Projeto complementar de EDA aprofundada sobre acidentes fatais. | Python · Pandas · NumPy · Matplotlib · Word |
 | **06** ([guia de entregas](GUIA_DO_PROFESSOR.md)) | Importação validada, medidas DAX, páginas analíticas e dashboard navegável. | Power BI · DAX |
-| **07** ([guia de entregas](GUIA_DO_PROFESSOR.md#unidade-7-e-demais-materiais)) | O índice registra as atividades da unidade sem presumir conclusão pelo Moodle; os arquivos finais de Pitch/Extra 2 não foram localizados nesta cópia do repositório. | Power BI · DAX |
+| [**07**](atividade_unidade_7_prf/README.md) | Modelagem com árvore de decisão. Atividade 1: auditoria da base modelável, remoção de variáveis com vazamento e separação de X e y. Atividade 2: One-Hot Encoding, treino/teste e primeira árvore com métricas. Atividade 3: avaliação com matriz de confusão e relatório de classificação. Atividades 4 e 5: regras ranqueadas por lift e comparação com a EDA da Unidade 5. Pitch e Extra 2 ficam fora desta publicação. | Python · Pandas · scikit-learn · Excel |
 
 ## 🔎 Unidade 05.3 — Análise Exploratória de Dados
 

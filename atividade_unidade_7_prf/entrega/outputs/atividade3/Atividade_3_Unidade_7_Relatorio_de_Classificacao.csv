@@ -1,0 +1,6 @@
+﻿classe;precisao;recall;f1_score;acidentes_teste
+Não fatal (0);0.9666;0.6429;0.7722;20196
+Fatal (1);0.1339;0.7134;0.2255;1563
+acurácia;;;0.648;21759
+média simples (macro);0.5503;0.6781;0.4988;21759
+média ponderada;0.9068;0.648;0.7329;21759

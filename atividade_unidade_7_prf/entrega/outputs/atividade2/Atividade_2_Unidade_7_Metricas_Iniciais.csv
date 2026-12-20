@@ -1,0 +1,4 @@
+﻿modelo;acuracia;acuracia_balanceada;precisao_fatal;recall_fatal;f1_fatal;roc_auc
+referência: sempre 'não fatal';0.9282;0.5;0.0;0.0;0.0;0.5
+árvore profundidade 3;0.8856;0.6754;0.2959;0.4299;0.3505;0.724
+árvore profundidade 4;0.648;0.6781;0.1339;0.7134;0.2255;0.7452

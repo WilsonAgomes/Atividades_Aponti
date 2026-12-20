@@ -1,0 +1,45 @@
+{
+  "modelo_escolhido": "DecisionTreeClassifier profundidade 4",
+  "parametros": {
+    "max_depth": 4,
+    "class_weight": "balanced",
+    "min_samples_leaf": 100,
+    "random_state": 42,
+    "one_hot_min_frequency": 30
+  },
+  "divisao": {
+    "teste": 0.3,
+    "estratificada": true,
+    "treino": 50770,
+    "teste_registros": 21759
+  },
+  "variaveis_X_originais": [
+    "uf",
+    "br_formatada",
+    "mes",
+    "dia_semana_num",
+    "hora",
+    "fase_dia",
+    "causa_acidente",
+    "tipo_acidente",
+    "condicao_metereologica",
+    "tipo_pista",
+    "tracado_via",
+    "uso_solo"
+  ],
+  "colunas_apos_one_hot": 217,
+  "metricas_teste": {
+    "acuracia": 0.648,
+    "acuracia_balanceada": 0.6781,
+    "precisao_fatal": 0.1339,
+    "recall_fatal": 0.7134,
+    "f1_fatal": 0.2255,
+    "roc_auc": 0.7452
+  },
+  "matriz_confusao": {
+    "vn": 12984,
+    "fp": 7212,
+    "fn": 448,
+    "vp": 1115
+  }
+}
