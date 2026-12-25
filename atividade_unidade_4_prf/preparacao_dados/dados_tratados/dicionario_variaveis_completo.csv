@@ -1,0 +1,45 @@
+﻿variavel;descricao;origem;uso;na_base_modelavel
+id;"Identificador da ocorrência; não se repete";Original da PRF;Só análise;Não
+data_inversa;Data do acidente, no formato AAAA-MM-DD;Original da PRF;Só análise;Não
+dia_semana;Dia da semana por extenso;Original da PRF;Análise e modelagem;Sim
+horario;Horário do acidente (HH:MM:SS);Original da PRF;Só análise;Não
+uf;Sigla do estado onde ocorreu o acidente;Original da PRF;Análise e modelagem;Sim
+br;"Número da rodovia federal; 0 quando não informado (167 casos)";Original da PRF;Só análise;Não
+km;"Quilômetro da rodovia; vírgula decimal convertida para número";Original da PRF;Só análise;Não
+municipio;Município do acidente;Original da PRF;Análise e modelagem;Sim
+causa_acidente;"Causa principal registrada; definida depois do acidente";Original da PRF;Análise e modelagem;Sim
+tipo_acidente;"Tipo de acidente, como colisão frontal ou tombamento; definido depois do acidente";Original da PRF;Análise e modelagem;Sim
+classificacao_acidente;Classificação pelas vítimas: sem vítimas, com vítimas feridas, com vítimas fatais ou ignorado;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+fase_dia;Fase do dia: amanhecer, pleno dia, anoitecer ou plena noite;Original da PRF;Análise e modelagem;Sim
+sentido_via;Sentido da via: crescente, decrescente ou não informado;Original da PRF;Só análise;Não
+condicao_metereologica;Condição do tempo no momento do acidente (nome mantido como na fonte);Original da PRF;Análise e modelagem;Sim
+tipo_pista;Tipo de pista: simples, dupla ou múltipla;Original da PRF;Análise e modelagem;Sim
+tracado_via;"Traçado da via, como reta, curva ou declive; pode ter mais de um valor, separados por ponto e vírgula";Original da PRF;Análise e modelagem;Sim
+uso_solo;"Tipo de trecho: SIM = urbano; NÃO = rural";Original da PRF;Análise e modelagem;Sim
+pessoas;Total de pessoas envolvidas no acidente;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+mortos;Número de pessoas mortas;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+feridos_leves;Número de feridos leves;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+feridos_graves;Número de feridos graves;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+ilesos;Número de pessoas sem ferimentos;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+ignorados;Número de pessoas com estado físico não informado;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+feridos;Feridos leves + feridos graves;Original da PRF;Proibida na modelagem (revela o desfecho);Não
+veiculos;Número de veículos envolvidos;Original da PRF;Só análise;Não
+latitude;Latitude do local, em graus decimais;Original da PRF;Só análise;Não
+longitude;Longitude do local, em graus decimais;Original da PRF;Só análise;Não
+regional;"Superintendência regional da PRF responsável; 2 casos sem informação";Original da PRF;Só análise;Não
+delegacia;"Delegacia da PRF responsável; 22 casos sem informação";Original da PRF;Só análise;Não
+uop;"Unidade operacional da PRF responsável; 38 casos sem informação";Original da PRF;Só análise;Não
+ano;Ano extraído da data da ocorrência;Criada na preparação;Só análise;Não
+mes;Mês numérico da ocorrência (1 a 12);Criada na preparação;Análise e modelagem;Sim
+trimestre;Trimestre da ocorrência (1 a 4);Criada na preparação;Análise e modelagem;Sim
+dia_semana_num;Dia da semana em número: 0 = segunda-feira, 6 = domingo;Criada na preparação;Análise e modelagem;Sim
+fim_de_semana;"1 para sábado ou domingo; 0 nos demais dias";Criada na preparação;Análise e modelagem;Sim
+hora;Hora cheia extraída do horário (0 a 23);Criada na preparação;Análise e modelagem;Sim
+turno;Madrugada (0h–5h), manhã (6h–11h), tarde (12h–17h) ou noite (18h–23h);Criada na preparação;Análise e modelagem;Sim
+faixa_horaria;Faixa de três horas, como 18H-20H;Criada na preparação;Análise e modelagem;Sim
+acidente_fatal;"1 se mortos >= 1; caso contrário, 0";Criada na preparação;Alvo;Sim
+total_vitimas;Mortos + feridos leves + feridos graves;Criada na preparação;Proibida na modelagem (revela o desfecho);Não
+acidente_grave;"1 se houve morto ou ferido grave; caso contrário, 0";Criada na preparação;Proibida na modelagem (revela o desfecho);Não
+indice_gravidade;mortos × 3 + feridos_graves × 2 + feridos_leves;Criada na preparação;Proibida na modelagem (revela o desfecho);Não
+br_formatada;"Rodovia no formato BR-000; BR-IGNORADA quando br = 0";Criada na preparação;Análise e modelagem;Sim
+chave_localidade;UF + município + rodovia formatada;Criada na preparação;Só análise;Não

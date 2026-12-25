@@ -18,7 +18,7 @@ As atividades extras, o Pitch e a Extra 2 da Unidade 7 ficam somente no notebook
 
 As atividades estão organizadas por unidade e acompanham a evolução do projeto: da exploração inicial dos dados à criação de indicadores, dashboards, tratamento de dados e análises exploratórias com Python.
 
-Cada pasta possui um `README.md` próprio, com os objetivos, arquivos, códigos, resultados e detalhes da respectiva atividade.
+As pastas das unidades têm um `README.md` próprio, com os objetivos, arquivos e resultados. As entregas das Unidades 3 e 6 estão listadas no [guia](GUIA_DO_PROFESSOR.md).
 
 ## 🎯 Objetivo
 
@@ -40,6 +40,16 @@ Além do aprendizado acadêmico, o repositório tem como objetivo demonstrar a e
 | [**05.3**](atividade_unidade_5_3_prf/README.md) | Projeto complementar de EDA aprofundada sobre acidentes fatais. | Python · Pandas · NumPy · Matplotlib · Word |
 | **06** ([guia de entregas](GUIA_DO_PROFESSOR.md)) | Importação validada, medidas DAX, páginas analíticas e dashboard navegável. | Power BI · DAX |
 | [**07**](atividade_unidade_7_prf/README.md) | Modelagem com árvore de decisão. Atividade 1: auditoria da base modelável, remoção de variáveis com vazamento e separação de X e y. Atividade 2: One-Hot Encoding, treino/teste e primeira árvore com métricas. Atividade 3: avaliação com matriz de confusão e relatório de classificação. Atividades 4 e 5: regras ranqueadas por lift e comparação com a EDA da Unidade 5. Pitch e Extra 2 ficam fora desta publicação. | Python · Pandas · scikit-learn · Excel |
+| [**08**](atividade_unidade_8_prf/README.md) | Mensagens analíticas, esqueleto do relatório gerencial e regras da árvore em linguagem gerencial. | Word · PDF |
+| [**09**](atividade_unidade_9_prf/README.md) | Inventário do projeto, auditoria das bases, revisão das regras, relatório gerencial e apresentação final. | Python · Word · PowerPoint |
+
+## ⭐ Resultado final
+
+- [Relatório gerencial (PDF)](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Relatorio_Gerencial_PRF2025.pdf)
+- [Apresentação final (PowerPoint)](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Apresentacao_Final_PRF2025.pptx)
+- [Dashboard (Power BI)](atividade_unidade_6_prf/entrega/Dashboard_Completo/Dashboard_Completo_PRF_2025.pbix)
+
+Colisão frontal e atropelamento de pedestre são 10,7% dos acidentes registrados em 2025, mas respondem por 44,1% dos acidentes com morte.
 
 ## 🔎 Unidade 05.3 — Análise Exploratória de Dados
 
@@ -91,6 +101,10 @@ Frequências e rankings
 Análise de acidentes fatais
     ↓
 Cruzamentos, correlações e interpretação dos resultados
+    ↓
+Árvore de decisão e regras explicáveis
+    ↓
+Relatório gerencial e apresentação final
 
 ```
 
@@ -100,9 +114,14 @@ Cruzamentos, correlações e interpretação dos resultados
 
 Na base de 2025: **6.043 mortos + 83.550 feridos = 89.593 vítimas**. A letalidade operacional é `mortos / total_vitimas × 100` (6,74%); quando não há vítimas, a taxa é indefinida. Esse indicador difere do percentual de acidentes fatais.
 
-## Validação automatizada
+## Como reproduzir
 
-Execute `python -B -m unittest discover -s tests -v` na raiz. Os testes conferem a definição da atividade 5.3, a base analítica por ocorrência, a exclusão do indicador da modelagem, as exportações SQL e a execução dos notebooks.
+1. Instale o Python 3 e as bibliotecas: `pip install -r atividade_unidade_5_prf/requirements.txt scikit-learn`.
+2. Execute o [notebook de preparação da Unidade 4](atividade_unidade_4_prf/preparacao_dados/notebooks/01_preparacao_dados_prf_2025.ipynb). Ele lê o CSV original da PRF, que já está no repositório, e gera as duas bases tratadas.
+3. Execute os [notebooks da Unidade 7](atividade_unidade_7_prf/entrega/outputs/), da Atividade 1 à 5, para refazer a árvore e as regras.
+4. Abra o [dashboard](atividade_unidade_6_prf/entrega/Dashboard_Completo/Dashboard_Completo_PRF_2025.pbix) no Power BI Desktop. Os dados já estão no arquivo; não é preciso clicar em Atualizar.
+
+**Valores para conferir:** 72.529 acidentes, 5.210 com morte (7,18%), 6.043 mortos e 89.593 vítimas. A base analítica tem 44 colunas e a modelável, 19. Todas estão explicadas no [dicionário de variáveis](atividade_unidade_4_prf/preparacao_dados/dados_tratados/dicionario_variaveis_completo.csv).
 
 ## Indicador padronizado nas atividades
 

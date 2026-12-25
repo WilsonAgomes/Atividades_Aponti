@@ -32,7 +32,7 @@ O projeto Power BI está em [`atividade_unidade_6_prf`](atividade_unidade_6_prf/
 | 4 | [Pacote para envio](atividade_unidade_6_prf/entrega/ENVIAR_NO_MOODLE_Atividade_4/Atividade_4_Unidade_6_Primeira_Versao_Dashboard_PRF_2025.zip) |
 | 5 | [Pacote para envio](atividade_unidade_6_prf/entrega/ENVIAR_NO_MOODLE_Atividade_5/Atividade_5_Unidade_6_Paginas_Analiticas_Orientadas_ao_Alvo_PRF_2025.zip) e [materiais de apoio](atividade_unidade_6_prf/entrega/ENVIAR_NO_MOODLE_Atividade_5/materiais_de_apoio/). |
 | 6 | [Pacote para envio](atividade_unidade_6_prf/entrega/ENVIAR_NO_MOODLE_Atividade_6/Atividade_6_Unidade_6_Dashboard_Navegavel_PRF_2025.zip) |
-| Dashboard completo | [Pacote com oito páginas](atividade_unidade_6_prf/entrega/Dashboard_Completo/Dashboard_Completo_PRF_2025.zip) |
+| Dashboard completo | [PBIX pronto para abrir](atividade_unidade_6_prf/entrega/Dashboard_Completo/Dashboard_Completo_PRF_2025.pbix) e [pacote com oito páginas](atividade_unidade_6_prf/entrega/Dashboard_Completo/Dashboard_Completo_PRF_2025.zip) |
 
 As atividades extras da Unidade 6 também ficam no notebook e foram excluídas desta publicação.
 
@@ -49,6 +49,27 @@ As atividades extras da Unidade 6 também ficam no notebook e foram excluídas d
 - A apresentação Pitch e a Extra 2 da Unidade 7 ficam somente no notebook e foram excluídas desta publicação.
 - A pasta `atividade_unidade_7_prf` atual contém as atividades da Unidade 7. Uma pasta anterior com o mesmo nome guardava materiais de apoio da Atividade 5 da Unidade 6, que hoje estão junto dessa atividade.
 - [Atividade introdutória de árvore de decisão](atividade_arvore_decisao_prf_2025/Atividade_Introdutoria_Arvore_de_Decisao_PRF_2025.docx).
+
+## Unidades 8 e 9
+
+### Unidade 8 — Comunicação dos resultados
+
+| Atividade | Conteúdo | Arquivos |
+|:---:|---|---|
+| 1 | Converter resultados em mensagens analíticas | [PDF](atividade_unidade_8_prf/entrega/outputs/atividade1/M8_Atividade_1_Unidade_8_Mensagens_Analiticas_PRF2025.pdf) · [Word](atividade_unidade_8_prf/entrega/outputs/atividade1/M8_Atividade_1_Unidade_8_Mensagens_Analiticas_PRF2025.docx) |
+| 2 | Esqueleto do relatório gerencial | [PDF](atividade_unidade_8_prf/entrega/outputs/atividade2/M8_Atividade_2_Unidade_8_Esqueleto_do_Relatorio_PRF2025.pdf) · [Word](atividade_unidade_8_prf/entrega/outputs/atividade2/M8_Atividade_2_Unidade_8_Esqueleto_do_Relatorio_PRF2025.docx) |
+| 3 | Regras da árvore em linguagem gerencial | [PDF](atividade_unidade_8_prf/entrega/outputs/atividade3/M8_Atividade_3_Unidade_8_Regras_em_Linguagem_Gerencial_PRF2025.pdf) · [Word](atividade_unidade_8_prf/entrega/outputs/atividade3/M8_Atividade_3_Unidade_8_Regras_em_Linguagem_Gerencial_PRF2025.docx) |
+
+### Unidade 9 — Revisão e apresentação final
+
+| Atividade | Conteúdo | Arquivos |
+|:---:|---|---|
+| 1 | Inventário do projeto | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade1/M9_Atividade_1_Unidade_9_Inventario_do_Projeto_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade1/M9_Atividade_1_Unidade_9_Inventario_do_Projeto_PRF2025.docx) |
+| 2 | Auditoria das bases | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade2/M9_Atividade_2_Unidade_9_Auditoria_das_Bases_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade2/M9_Atividade_2_Unidade_9_Auditoria_das_Bases_PRF2025.docx) |
+| 3 | Revisão das regras explicáveis | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade3/M9_Atividade_3_Unidade_9_Revisao_das_Regras_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade3/M9_Atividade_3_Unidade_9_Revisao_das_Regras_PRF2025.docx) |
+| 4 | Fechamento do projeto | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Fechamento_do_Projeto_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Fechamento_do_Projeto_PRF2025.docx) |
+| 4 | Relatório gerencial | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Relatorio_Gerencial_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Relatorio_Gerencial_PRF2025.docx) |
+| 4 | Apresentação final | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Apresentacao_Final_PRF2025.pdf) · [PowerPoint](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Apresentacao_Final_PRF2025.pptx) |
 
 ## Convenção de pastas
 

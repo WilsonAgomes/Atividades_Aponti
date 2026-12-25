@@ -18,6 +18,7 @@ decisão explicável — terceira etapa do projeto PRF 2025
 - `dados_tratados/base_analitica_prf_2025.csv` — base completa, para EDA e dashboard.
 - `dados_tratados/base_modelavel_prf_2025.csv` — apenas variáveis explicativas + alvo, sem data leakage.
 - `dados_tratados/dicionario_variaveis_modulo4.csv` — dicionário das variáveis criadas/tratadas.
+- `dados_tratados/dicionario_variaveis_completo.csv` — dicionário com as 44 colunas da base analítica.
 - `logs/resumo_final.csv` — resumo numérico da preparação (linhas, colunas, duplicidades, taxa de
   acidentes fatais e total de vítimas).
 - `logs/distribuicao_alvo.png` — gráfico da distribuição da variável-alvo.
