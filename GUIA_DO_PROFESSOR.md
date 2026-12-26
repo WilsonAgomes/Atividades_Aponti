@@ -70,6 +70,8 @@ As atividades extras da Unidade 6 também ficam no notebook e foram excluídas d
 | 4 | Fechamento do projeto | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Fechamento_do_Projeto_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Fechamento_do_Projeto_PRF2025.docx) |
 | 4 | Relatório gerencial | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Relatorio_Gerencial_PRF2025.pdf) · [Word](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Relatorio_Gerencial_PRF2025.docx) |
 | 4 | Apresentação final | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Apresentacao_Final_PRF2025.pdf) · [PowerPoint](atividade_unidade_9_prf/entrega/outputs/atividade4/M9_Atividade_4_Unidade_9_Apresentacao_Final_PRF2025.pptx) |
+| 5 | Storytelling ilustrado da minha jornada no curso | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade5/M9_Atividade_5_Unidade_9_Storytelling_Ilustrado_PRF2025.pdf) · [PowerPoint](atividade_unidade_9_prf/entrega/outputs/atividade5/M9_Atividade_5_Unidade_9_Storytelling_Ilustrado_PRF2025.pptx) |
+| 5 | Slides da minha jornada no curso | [PDF](atividade_unidade_9_prf/entrega/outputs/atividade5/M9_Atividade_5_Unidade_9_Storytelling_Minha_Jornada_PRF2025.pdf) · [PowerPoint](atividade_unidade_9_prf/entrega/outputs/atividade5/M9_Atividade_5_Unidade_9_Storytelling_Minha_Jornada_PRF2025.pptx) |
 
 ## Convenção de pastas
 
